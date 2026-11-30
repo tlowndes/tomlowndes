@@ -1,7 +1,7 @@
 ---
 title: "Hiding the Face: How One Big Letter Became a Magazine"
 metaTitle: "Hiding the Face: Making Valour Magazine"
-description: "The story behind Valour, a concept men's lifestyle magazine from my final-year university project, from a cut-out V over the cover model's face to a screen print and a full set of editorial spreads."
+description: "The story behind Valour, a concept men's lifestyle magazine from my final-year project: a cut-out V over the cover face, a screen print and editorial spreads."
 date: 2026-10-08
 tags: [projects, design]
 draft: false

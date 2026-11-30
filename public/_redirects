@@ -1,0 +1,2 @@
+# Browsers and crawlers often request /sitemap.xml. The build publishes /sitemap-index.xml.
+/sitemap.xml /sitemap-index.xml 301
