@@ -1,6 +1,6 @@
 ---
 title: "Piholegotchi"
-description: "An old hacking gadget turned into a calm e-ink screen for the house: what's playing, how many ads are blocked, and when the bins go out. One day from first mock-up to a working device."
+description: "An old hacking gadget turned into a calm e-ink screen: what's playing, how many ads are blocked, and when the bins go out. One day from mock-up to working."
 date: "Nov 11 2026"
 repoURL: "https://github.com/tlowndes/piholegotchi"
 image: ../../../assets/projects/piholegotchi/hero-shelf.webp

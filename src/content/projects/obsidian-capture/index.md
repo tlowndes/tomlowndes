@@ -1,6 +1,6 @@
 ---
 title: "Flight Deck (formerly Vault Capture)"
-description: "A two-button Android capture app that grew, in three and a half weeks, into Flight Deck: a daily home screen for tasks, focus, habits and reading, built around an Obsidian vault."
+description: "A two-button Android capture app that grew into Flight Deck in three and a half weeks: a home screen for tasks, focus, habits and reading on an Obsidian vault."
 date: "Oct 7 2026"
 featured: 1
 repoURL: "https://github.com/tlowndes/ObsidianCapture"

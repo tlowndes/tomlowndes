@@ -1,6 +1,7 @@
 ---
 title: "Digital Mise-en-Place: My Air-Gapped Keychain Rescue Kit"
-description: "Why 100% cloud reliance is an executive function trap, and how a dual-partitioned SanDisk drive on my Orbitkey keeps my digital life running completely off-grid."
+metaTitle: "Digital Mise-en-Place: Air-Gapped Rescue Kit"
+description: "Why 100% cloud reliance is an executive function trap, and how a dual-partitioned SanDisk drive on my Orbitkey keeps my digital life running off-grid."
 date: 2026-09-26
 tags: [tech, workflow, self-hosted, edc]
 ---
@@ -17,7 +18,7 @@ This is the digital half of the kit: a 128GB SanDisk Ultra Dual Drive Go sitting
 
 ---
 
-![SanDisk USB-C drive attached to a key ring with keys on a white background](/blog/digital-mise-en-place/sandisk.jpg)
+![SanDisk USB-C drive attached to a key ring with keys on a white background](../../../assets/blog/digital-mise-en-place/sandisk.jpg)
 
 ---
 
