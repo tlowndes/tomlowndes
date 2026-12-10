@@ -10,7 +10,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Tom Lowndes | Design lead in Cannock, Staffordshire",
-  DESCRIPTION: "Design lead for in-house and remote teams. Freelance app, brand and web design from Cannock, Staffordshire.",
+  DESCRIPTION: "Design lead in Cannock, Staffordshire. App, brand and web design, with 13+ years across brand, print and digital.",
 };
 
 export const BLOG: Metadata = {
@@ -35,12 +35,12 @@ export const USES: Metadata = {
 
 export const NOW: Metadata = {
   TITLE: "Now",
-  DESCRIPTION: "What I'm focused on right now: looking for my next design role, building small apps, keeping a calm digital setup, home server plans and current reading.",
+  DESCRIPTION: "What I'm focused on right now: building small apps, keeping a calm digital setup, home server plans and current reading.",
 };
 
 export const CONTACT: Metadata = {
   TITLE: "Contact",
-  DESCRIPTION: "Get in touch with Tom Lowndes about design roles, freelance work or collaborations. Use the form or email, and expect a reply within a couple of working days.",
+  DESCRIPTION: "Get in touch with Tom Lowndes about projects or collaborations. Use the form or email, and expect a reply within a couple of working days.",
 };
 
 // Web3Forms access key. Public by design: it only lets the form send to the inbox it was created for.
