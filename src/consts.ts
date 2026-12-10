@@ -10,7 +10,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Tom Lowndes | Design lead in Cannock, Staffordshire",
-  DESCRIPTION: "Design lead for in-house and remote teams. Freelance app, brand and web design from Cannock, Staffordshire.",
+  DESCRIPTION: "Design lead in Cannock, Staffordshire. App, brand and web design, with 13+ years across brand, print and digital.",
 };
 
 export const BLOG: Metadata = {
@@ -35,12 +35,12 @@ export const USES: Metadata = {
 
 export const NOW: Metadata = {
   TITLE: "Now",
-  DESCRIPTION: "What I'm focused on right now: looking for my next design role, building small apps, keeping a calm digital setup, home server plans and current reading.",
+  DESCRIPTION: "What I'm focused on right now: building small apps, keeping a calm digital setup, home server plans and current reading.",
 };
 
 export const CONTACT: Metadata = {
   TITLE: "Contact",
-  DESCRIPTION: "Get in touch with Tom Lowndes about design roles, freelance work or collaborations. Use the form or email, and expect a reply within a couple of working days.",
+  DESCRIPTION: "Get in touch with Tom Lowndes about projects or collaborations. Use the form or email, and expect a reply within a couple of working days.",
 };
 
 // Web3Forms access key. Public by design: it only lets the form send to the inbox it was created for.
@@ -49,11 +49,6 @@ export const WEB3FORMS_KEY = "2b88b315-cd04-4d42-81fe-fc3899e7ad14";
 export const CV: Metadata = {
   TITLE: "CV",
   DESCRIPTION: "Design lead with 13+ years across brand, print, packaging, digital and video. CV and portfolio downloads.",
-};
-
-export const SERVICES: Metadata = {
-  TITLE: "Freelance Brand and Web Designer, Cannock | From £250",
-  DESCRIPTION: "Freelance branding, websites, app design and social graphics from Cannock, Staffordshire. Clear starting prices and a fixed quote for every project.",
 };
 
 export const SOCIALS: Socials = [
