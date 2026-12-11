@@ -24,6 +24,14 @@ const { title, description, image, imageAlt, article, fullTitle, noindex, jsonLd
 <html lang="en-GB">
   <head>
     <Head title={fullTitle ? title : `${title} | ${SITE.NAME}`} description={description} image={image} imageAlt={imageAlt} article={article} noindex={noindex} jsonLd={jsonLd} />
+    <!-- Google Analytics -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-XHZP9XQC73"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XHZP9XQC73');
+    </script>
   </head>
   <body>
     <!-- Stops Cloudflare's email obfuscation rewriting mailto links to /cdn-cgi/l/email-protection, which crawlers report as broken -->
