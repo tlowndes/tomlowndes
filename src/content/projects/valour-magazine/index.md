@@ -1,5 +1,6 @@
 ---
 title: "Valour Magazine"
+metaTitle: "Valour Magazine: Concept Magazine Design"
 description: "A concept men's lifestyle magazine with a bold cut-out V identity, carried from cover poster to screen print to editorial spreads"
 date: "Jun 1 2012"
 ---

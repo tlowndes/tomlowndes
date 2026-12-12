@@ -1,6 +1,6 @@
 ---
 title: "Tiny Tools, Less Friction: Two Apps I Built to Stop Starting From Zero"
-metaTitle: "Tiny Tools, Less Friction: Two Apps I Built"
+metaTitle: "Tiny Tools, Less Friction: Two Apps"
 description: "How a folder-making script grew into a desktop app, and why I built an Android app that drops tasks and links straight into my Obsidian vault."
 date: 2026-10-07
 tags: [tech, workflow, design, ui/ux, coding]

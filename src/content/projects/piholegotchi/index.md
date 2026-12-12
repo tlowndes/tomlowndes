@@ -1,5 +1,6 @@
 ---
 title: "Piholegotchi"
+metaTitle: "Piholegotchi: E-Ink Pi-hole Dashboard"
 description: "An old hacking gadget turned into a calm e-ink screen: what's playing, how many ads are blocked, and when the bins go out. One day from mock-up to working."
 date: "Nov 11 2026"
 repoURL: "https://github.com/tlowndes/piholegotchi"
@@ -51,9 +52,9 @@ A web page at piholegotchi.local shows a live view of the screen, a switch for e
 
 When I couldn't choose between three styles, I built all three. Each one shows as a thumbnail drawn from my real data, and I pick from there.
 
-![The settings page on a phone: a live view of the e-ink screen, and the style picker with three thumbnails for each screen](../../../assets/projects/piholegotchi/settings-phone.webp)
+![Phone settings page with a live e-ink screen view and a style picker](../../../assets/projects/piholegotchi/settings-phone.webp)
 
-![All 18 styles, three each for weather, server health, calendar, bin day, plants and pets, and night mode](../../../assets/projects/piholegotchi/styles-grid.webp)
+![All 18 styles, three each for weather, server health, calendar, bins, plants, pets and night mode](../../../assets/projects/piholegotchi/styles-grid.webp)
 
 ## What didn't work
 

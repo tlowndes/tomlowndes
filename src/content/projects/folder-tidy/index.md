@@ -1,5 +1,6 @@
 ---
 title: "Folder Tidy"
+metaTitle: "Folder Tidy: Windows Folder Cleaner App"
 description: "A Windows app that cleans up empty folders, sorts finished downloads into the right place and lets you undo any of it"
 date: "Oct 8 2026"
 featured: 3

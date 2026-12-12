@@ -1,5 +1,5 @@
 ---
-title: "I'm a Designer, Not a Developer: Rebuilding My Portfolio With Claude Code"
+title: "Designer, Not a Developer: Rebuilding My Site With Claude Code"
 metaTitle: "Rebuilding My Portfolio With Claude Code"
 description: "How I used Claude Code to audit, redesign and fix my own portfolio site, what I decided, where I pushed back and what other designers can take from it."
 date: 2026-10-18
