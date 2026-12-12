@@ -61,7 +61,7 @@ The world is loud, abrasive, and relentlessly uncaring. When sensory static pile
 
 Working memory is a treacherous thing. Rely on it, and it will drop your keys in the bin and forget where you parked your life. Digital note apps are loaded with landmines—you pull out a screen to write down a sudden spark, hit an app badge, and boom, the thought is gone forever.
 
-![Open pocket notebook with a pen and pencil on a white background](/blog/edc-packing/notebook.jpg)
+![Open pocket notebook with a pen and pencil on a white background](../../../assets/blog/edc-packing/notebook.jpg)
 
 * **Field Notes Kraft Dot-Grid Notebook:** Paper doesn't ping, nag, or demand a firmware update. It just sits there, waiting for the ink. A quick scribble, a rough wireframe, a fleeting thought—captured before it evaporates.
 * **Uni Jetstream 4&1 Multi-Pen:** One tool, four ink colours, a pencil, and an eraser. It’s the kitchen workhorse knife of stationeries: functional, unpretentious, and completely reliable.

@@ -19,13 +19,13 @@ This one started life as a Python script. If you missed it, [here's the original
 
 It worked, but it was a terminal prompt: no preview, no job numbers, and no way to tidy up the folders I'd made before the script existed. I had to run it every single time, it only really lived on one machine, and there's no Python on my main PC these days. I wanted something clean that felt like a proper app: friendlier to use, and not tied to a terminal window and a script. That's why it became an Electron app.
 
-![Concept sketch of the original terminal script](/afc-sketch-1-terminal.svg)
+<img src="/afc-sketch-1-terminal.svg" alt="Concept sketch of the original terminal script" width="800" height="500" loading="lazy" decoding="async">
 
 ### Designing before coding
 
 Before I wrote the new app I mocked up the design and agreed the layout first. The result has big type buttons, and a live preview of the folder tree on the right so I can see exactly what I'm about to create.
 
-![Concept sketch: layout options](/afc-sketch-3-options.svg)
+<img src="/afc-sketch-3-options.svg" alt="Concept sketch: layout options" width="800" height="500" loading="lazy" decoding="async">
 
 ![The finished app](../../../assets/afc-final-create.png)
 
