@@ -44,7 +44,7 @@ export const siteGraph = {
 };
 
 // Blog posts use BlogPosting; pages without a publish date (Uses) use a plain WebPage
-export function articleSchema(opts: { type?: string; url: string; headline: string; description: string; image: string; published?: Date; about?: string }) {
+export function articleSchema(opts: { type?: string; url: string; headline: string; description: string; image: string; published?: Date }) {
   return {
     "@context": "https://schema.org",
     "@type": opts.type ?? "BlogPosting",
@@ -55,6 +55,6 @@ export function articleSchema(opts: { type?: string; url: string; headline: stri
     author: { "@id": PERSON_ID },
     publisher: { "@id": ORG_ID },
     mainEntityOfPage: opts.url,
-    ...(opts.about && { about: { "@type": "Thing", name: opts.about } }),
+    isPartOf: { "@id": WEBSITE_ID },
   };
 }
