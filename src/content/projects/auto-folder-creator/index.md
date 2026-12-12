@@ -35,11 +35,11 @@ Pick a project type, type a name, hit Enter. The folders, a Word brief and any t
 
 Concept sketches showing how the idea grew from a terminal prompt into a windowed app.
 
-![Sketch of the original terminal script](/afc-sketch-1-terminal.svg)
+<img src="/afc-sketch-1-terminal.svg" alt="Sketch of the original terminal script" width="800" height="500" loading="lazy" decoding="async">
 
-![Wireframe of the first app layout](/afc-sketch-2-wireframe.svg)
+<img src="/afc-sketch-2-wireframe.svg" alt="Wireframe of the first app layout" width="800" height="500" loading="lazy" decoding="async">
 
-![Layout options: tabs, cards or sidebar](/afc-sketch-3-options.svg)
+<img src="/afc-sketch-3-options.svg" alt="Layout options: tabs, cards or sidebar" width="800" height="500" loading="lazy" decoding="async">
 
 It's a small tool, but it's the sort of small tool that quietly saves a few minutes, dozens of times a month, forever.
 
