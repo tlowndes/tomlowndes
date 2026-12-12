@@ -14,7 +14,7 @@ export const HOME: Metadata = {
 };
 
 export const BLOG: Metadata = {
-  TITLE: "Blog",
+  TITLE: "Blog: Design, Workflow and Self-Hosting",
   DESCRIPTION: "Field notes on designing systems for an AuDHD brain, friction-free everyday carry, self-hosted hardware and calm technology.",
 };
 
@@ -24,22 +24,22 @@ export const WORK: Metadata = {
 };
 
 export const PROJECTS: Metadata = {
-  TITLE: "Projects",
+  TITLE: "Projects: App, Brand and Web Design",
   DESCRIPTION: "Selected design work by Tom Lowndes: brand systems, print production, digital interfaces, small apps and the case studies behind them.",
 };
 
 export const USES: Metadata = {
-  TITLE: "Uses",
+  TITLE: "Uses: Everyday Carry, Tools and Tech",
   DESCRIPTION: "A living index of the physical hardware, everyday carry, digital tools, and self-hosted infrastructure I use daily.",
 };
 
 export const NOW: Metadata = {
-  TITLE: "Now",
+  TITLE: "Now: What I'm Building and Reading",
   DESCRIPTION: "What I'm focused on right now: building small apps, keeping a calm digital setup, home server plans and current reading.",
 };
 
 export const CONTACT: Metadata = {
-  TITLE: "Contact",
+  TITLE: "Contact Me About Design Projects",
   DESCRIPTION: "Get in touch with Tom Lowndes about projects or collaborations. Use the form or email, and expect a reply within a couple of working days.",
 };
 
@@ -47,7 +47,7 @@ export const CONTACT: Metadata = {
 export const WEB3FORMS_KEY = "2b88b315-cd04-4d42-81fe-fc3899e7ad14";
 
 export const CV: Metadata = {
-  TITLE: "CV",
+  TITLE: "CV: Design Lead, Brand, Print, Digital",
   DESCRIPTION: "Design lead with 13+ years across brand, print, packaging, digital and video. CV and portfolio downloads.",
 };
 

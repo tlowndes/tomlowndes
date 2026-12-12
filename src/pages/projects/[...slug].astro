@@ -43,7 +43,7 @@ const siblings = [
 ].filter(Boolean) as { label: string; entry: CollectionEntry<"projects"> }[];
 ---
 
-<PageLayout title={project.data.title} description={project.data.description} image={shareImage} imageAlt={project.data.title}>
+<PageLayout title={project.data.metaTitle ?? project.data.title} description={project.data.description} image={shareImage} imageAlt={project.data.title}>
   <Container>
     <div class="space-y-12">
       <div class="animate">

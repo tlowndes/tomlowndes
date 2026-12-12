@@ -84,7 +84,7 @@ const shortDate = (date: Date) =>
           />
           <div class="flex-1 space-y-3">
             <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-black dark:text-white">
-              Tom Lowndes, design lead in Cannock, Staffordshire. <span class="font-serif italic font-normal text-black/65 dark:text-white/65">App, brand and web design.</span>
+              Tom Lowndes, design lead in Cannock. <span class="font-serif italic font-normal text-black/65 dark:text-white/65">App, brand and web design.</span>
             </h1>
             <p class="text-sm text-black/75 dark:text-white/75 leading-relaxed">
               App and UI design, branding and websites. I use AI tools like Claude Code to go from idea to working build faster.
@@ -162,7 +162,7 @@ const shortDate = (date: Date) =>
                     {image && (
                       <ContentPicture
                         src={image}
-                        alt=""
+                        alt={`${project.data.title} project preview`}
                         sizes="(min-width: 640px) 240px, 100vw"
                         class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                         pictureClass="block h-full w-full"

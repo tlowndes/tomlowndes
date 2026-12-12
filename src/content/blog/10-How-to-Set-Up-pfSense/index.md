@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up pfSense with a Zyxel Switch and UniFi Access Point for VLAN Segmentation"
+title: "How to Set Up pfSense, a Zyxel Switch and UniFi for VLANs"
 metaTitle: "pfSense, Zyxel and UniFi VLAN Setup Guide"
 description: "A practical guide to configuring Guest, IoT, and Office VLANs with pfSense, a Zyxel managed switch, and UniFi access points for safer, tidier networks."
 date: 2025-07-18
