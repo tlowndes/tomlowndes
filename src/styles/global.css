@@ -89,7 +89,8 @@ footer {
 /* Keep prose under utilities so a text-sm on an article still wins,
    the way an unlayered Tailwind 3 stylesheet did. */
 @layer components {
-  article {
+  article,
+  .prose-block {
     @apply max-w-full prose dark:prose-invert prose-img:mx-auto prose-img:my-auto;
     @apply prose-headings:font-semibold prose-p:font-serif;
     @apply prose-headings:text-black prose-headings:dark:text-white;
@@ -108,12 +109,14 @@ footer {
 }
 
 @layer utilities {
-  article a {
+  article a,
+  .prose-block a {
     @apply font-sans text-current underline underline-offset-2;
     @apply decoration-black/15 dark:decoration-white/30;
     @apply transition-colors duration-300 ease-in-out;
   }
-  article a:hover {
+  article a:hover,
+  .prose-block a:hover {
     @apply text-black dark:text-white;
     @apply decoration-black/25 dark:decoration-white/50;
   }
@@ -189,12 +192,16 @@ html.js .animate.show {
    Put the paragraph and list margins back; the sibling rules below still
    win where a space-y class asks for its own gap. */
 article[class*="space-y-"] > :where(p),
+.prose-block[class*="space-y-"] > :where(p),
 article[class*="space-y-"] > :where(ul),
-article[class*="space-y-"] > :where(ol) {
+.prose-block[class*="space-y-"] > :where(ul),
+article[class*="space-y-"] > :where(ol),
+.prose-block[class*="space-y-"] > :where(ol) {
   margin-top: 1.25em;
   margin-bottom: 1.25em;
 }
-article[class*="space-y-"] :where(li) {
+article[class*="space-y-"] :where(li),
+.prose-block[class*="space-y-"] :where(li) {
   margin-top: 0.5em;
   margin-bottom: 0.5em;
 }

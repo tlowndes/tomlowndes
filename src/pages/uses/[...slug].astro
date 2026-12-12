@@ -32,7 +32,6 @@ const jsonLd = articleSchema({
   headline: item.data.metaTitle ?? item.data.title,
   description: item.data.description ?? item.data.why,
   image: new URL(hero?.src ?? "/og-default.png", Astro.site).href,
-  about: item.data.metaTitle ?? item.data.title,
 });
 ---
 
