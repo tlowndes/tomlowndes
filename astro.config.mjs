@@ -24,6 +24,8 @@ export default defineConfig({
     }),
   ],
   vite: {
+    // Never inline built scripts into the HTML, so the CSP needs no script hashes.
+    build: { assetsInlineLimit: 0 },
     plugins: [tailwindcss()],
   },
 });
