@@ -2,6 +2,7 @@
 import Head from "@components/Head.astro";
 import Header from "@components/Header.astro";
 import Footer from "@components/Footer.astro";
+import CookieBanner from "@components/CookieBanner.astro";
 import { SITE } from "@consts";
 
 type Props = {
@@ -24,14 +25,14 @@ const { title, description, image, imageAlt, article, fullTitle, noindex, jsonLd
 <html lang="en-GB">
   <head>
     <Head title={fullTitle ? title : `${title} | ${SITE.NAME}`} description={description} image={image} imageAlt={imageAlt} article={article} noindex={noindex} jsonLd={jsonLd} />
-    <!-- Google Analytics -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-XHZP9XQC73"></script>
+    <!-- Google Analytics and Clarity load from this file only after the visitor accepts -->
     <script is:inline src="/js/analytics.js"></script>
   </head>
   <body>
     <!-- Stops Cloudflare's email obfuscation rewriting mailto links to /cdn-cgi/l/email-protection, which crawlers report as broken -->
     <!--email_off-->
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-black focus:px-3 focus:py-2 focus:text-sm focus:text-white dark:focus:bg-white dark:focus:text-black">Skip to content</a>
+    <CookieBanner />
     <Header />
     <main id="main" tabindex="-1" class="focus:outline-none focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black dark:focus-visible:outline-white">
       <slot />

@@ -1,0 +1,105 @@
+---
+import Container from "@components/Container.astro";
+import BackToPrev from "@components/BackToPrev.astro";
+import PageLayout from "@layouts/PageLayout.astro";
+import Link from "@components/Link.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+
+import { SITE } from "@consts";
+
+// Bump this when the page content changes
+const updated = new Date("2026-12-12");
+const prose = "prose-block space-y-3 text-black/75 dark:text-white/75";
+---
+
+<PageLayout title="Privacy and Cookies" description="What this site collects, which cookies it sets, how contact form messages are handled and your rights under UK data protection law.">
+  <Container>
+    <div class="animate mb-8">
+      <BackToPrev href="/">
+        Back to home
+      </BackToPrev>
+    </div>
+    <div class="space-y-14">
+      <!-- Header -->
+      <section class="animate space-y-5 border-b border-black/10 pb-8 dark:border-white/10">
+        <span class="font-mono text-[11px] uppercase tracking-widest text-black/65 dark:text-white/65">
+          Privacy // Updated {updated.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
+        </span>
+        <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-black dark:text-white">
+          Privacy and cookies <span class="font-serif italic font-normal text-black/65 dark:text-white/65">in plain words.</span>
+        </h1>
+      </section>
+
+      <section class="animate space-y-4">
+        <SectionHeading title="01. Who I Am" />
+        <div class={prose}>
+          <p>
+            I'm Tom Lowndes. I run this site and I'm responsible for the personal information it collects. You can reach me at <Link href={`mailto:${SITE.EMAIL}`}>{SITE.EMAIL}</Link>.
+          </p>
+        </div>
+      </section>
+
+      <section class="animate space-y-4">
+        <SectionHeading title="02. Analytics and Cookies" />
+        <div class={prose}>
+          <p>
+            I use these to see how the site is used, so I can improve it. Google Analytics and Microsoft Clarity only load if you choose Accept. You can change your choice at any time with "Cookie settings" at the bottom of any page.
+          </p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li>
+              <strong class="text-black dark:text-white">Google Analytics 4:</strong> sets cookies and records which pages are visited, along with details about your visit and device. <Link href="https://policies.google.com/privacy" external>Google's privacy policy</Link>.
+            </li>
+            <li>
+              <strong class="text-black dark:text-white">Microsoft Clarity:</strong> sets cookies and records how pages are used, including clicks, scrolling and session replays. <Link href="https://privacy.microsoft.com/privacystatement" external>Microsoft's privacy statement</Link>.
+            </li>
+            <li>
+              <strong class="text-black dark:text-white">Cloudflare Web Analytics:</strong> counts visits and measures page speed without using cookies. Cloudflare also hosts the site. <Link href="https://www.cloudflare.com/privacypolicy/" external>Cloudflare's privacy policy</Link>.
+            </li>
+          </ul>
+          <p>
+            Your choice is saved in your browser. You can also block or delete cookies in your browser settings and the site will still work. Google also offers a <Link href="https://tools.google.com/dlpage/gaoptout" external>browser add-on to opt out of Google Analytics</Link>.
+          </p>
+          <p>
+            If you pick a light, dark or system theme, your browser remembers the choice. It stays on your device.
+          </p>
+        </div>
+      </section>
+
+      <section class="animate space-y-4">
+        <SectionHeading title="03. The Contact Form" />
+        <div class={prose}>
+          <p>
+            The form asks for your name, email address, what your message is about, your business name (optional) and your message. <Link href="https://web3forms.com/privacy" external>Web3Forms</Link> processes it and sends it to me at {SITE.EMAIL}.
+          </p>
+          <p>
+            I use it only to read and reply to you. If you email me directly, I use what you send in the same way. My reason for using it is my legitimate interest in answering people who get in touch.
+          </p>
+        </div>
+      </section>
+
+      <section class="animate space-y-4">
+        <SectionHeading title="04. How Long I Keep It" />
+        <div class={prose}>
+          <p>
+            I keep messages only as long as I need them to deal with your enquiry and any work that follows. You can ask me to delete them sooner.
+          </p>
+          <p>
+            Google, Microsoft, Cloudflare and Web3Forms keep data under their own policies, linked above, and may process it outside the UK.
+          </p>
+        </div>
+      </section>
+
+      <section class="animate space-y-4">
+        <SectionHeading title="05. Your Rights" />
+        <div class={prose}>
+          <p>
+            Under UK data protection law you can ask for a copy of your information, ask me to correct or delete it, ask me to limit how I use it, object to my using it, or ask for it in a portable form. Email me and I'll reply within one month.
+          </p>
+          <p>
+            If you're unhappy with how I've handled your information, please tell me first. You can also complain to the <Link href="https://ico.org.uk/make-a-complaint/" external>Information Commissioner's Office (ICO)</Link>.
+          </p>
+        </div>
+      </section>
+    </div>
+  </Container>
+</PageLayout>
