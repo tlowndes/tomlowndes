@@ -8,19 +8,19 @@ tags: [tech, workflow, design, ui/ux, coding]
 
 Managing files in your Downloads folder can quickly become a chore, especially if you download a lot of files frequently. To keep your Downloads folder organized without manual intervention, you can create a Python script that automatically moves specific files to designated folders based on their file type or other criteria.
 
-### Project Overview
+## Project Overview
 The goal of this project is to develop a Python script that:
 
 - Monitors the Downloads folder for new files.
 - Identifies the file type or other properties of each file.
 - Moves the file to a specific folder based on its type or other criteria.
 
-### Why Automate?
+## Why Automate?
 - Efficiency: Save time by automating repetitive tasks.
 - Organization: Keep your files systematically arranged.
 - Focus: Spend less time managing files and more time on important tasks.
 
-### Requirements
+## Requirements
 To build this project, you'll need:
 
 - Python 3.x
@@ -34,7 +34,7 @@ pip install watchdog
 
 Here's a step-by-step guide to creating the script:
 
-### Step 1: Import Necessary Libraries
+## Step 1: Import Necessary Libraries
 
 ```python
 import os
@@ -43,7 +43,7 @@ import os
     from watchdog.events import FileSystemEventHandler
 ```
 
-### Step 2: Define the File Organization Logic
+## Step 2: Define the File Organization Logic
 
 Create a function to determine the destination folder based on the file type:
 
@@ -62,7 +62,7 @@ def get_destination_folder(filename):
         return 'Others'
 ```
 
-### Step 3: Create Event Handler Class
+## Step 3: Create Event Handler Class
 
 Define a class that inherits from FileSystemEventHandler to handle file creation events:
 
@@ -84,7 +84,7 @@ class FileHandler(FileSystemEventHandler):
 
 ```
 
-### Step 4: Set Up the Observer
+## Step 4: Set Up the Observer
 
 Set up the observer to watch the Downloads folder:
 
@@ -106,7 +106,7 @@ if __name__ == "__main__":
 
 ```
 
-### Running the Script
+## Running the Script
 To run the script, save it as file_organizer.py and execute it using Python:
 
 ```bash
@@ -117,6 +117,6 @@ python file_organizer.py
 
 The script will now monitor your Downloads folder and automatically move files to the appropriate subfolders.
 
-### Conclusion
+## Conclusion
 
 Automating the organization of your Downloads folder with Python can significantly improve your workflow and keep your files orderly. With some basic Python knowledge and the help of the watchdog library, you can set up a system that saves you time and effort in managing your files. Feel free to customize the script to fit your specific needs and preferences!
