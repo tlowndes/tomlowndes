@@ -10,12 +10,20 @@ buyLink: "https://www.orbitkey.eu/collections/key-organiser"
 buyLabel: "Official Orbitkey Store"
 ---
 
+## How I use it
+
+It holds my house keys, plus my Resqme tool and SanDisk rescue drive. It's quiet, secure and easy to find in a bag. I've had it for under a year.
+
 ## Eliminating the Rattle
 
 Standard keyrings are loud, scratch screens in pockets, and create continuous auditory static on walks. 
 
-The **Orbitkey Key Organiser** locks domestic keys flat inside an elasticated stack:
+The **Orbitkey Key Organiser** holds two to seven keys in a neat stack with a locking mechanism:
 
-- **Zero-Jingle Enclosure:** Keys rotate out smoothly on friction washers and tuck away flush.
+- **Silent Stack:** Keys sit in a neat, silent stack held by a locking mechanism.
 - **Peripheral Anchor:** Serves as the mounting post for the **Resqme escape tool** and the **SanDisk rescue drive**.
-- **Ergonomics:** Prevents keys from poking outward or gouging phone screens through trouser fabric.
+- **Scratch Prevention:** Keeps keys from scratching your phone and other belongings.
+
+## About the Orbitkey Key Organiser
+
+The Orbitkey Key Organiser holds two to seven standard keys in a neat stack. To set it up, you unscrew the locking mechanism, slide the keys in and screw it back together. Orbitkey says the stack stays silent and stops keys scratching phones and other belongings. Car keys and larger fobs go on a D-ring. An Extension Post adds room for four more keys. The leather version is made from top-grain cowhide, and Orbitkey gives a two-year limited warranty on its products. Keys need a keyhole wider than 4mm and must be shorter than 67mm.
