@@ -1,5 +1,6 @@
 // Cookie consent, then Google Analytics (GA4) and Microsoft Clarity.
-// Neither is requested until the visitor chooses Accept.
+// Neither is requested until the visitor chooses Accept. On later pages they load on the first
+// interaction, or 4 seconds after the page has loaded, so they don't slow the first paint.
 (function () {
   const GA_ID = "G-XHZP9XQC73";
   const CLARITY_ID = "zrw1rjgvfq";
@@ -35,6 +36,19 @@
     window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
     window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
     addScript("https://www.clarity.ms/tag/" + CLARITY_ID);
+  }
+
+  // For visitors who accepted on an earlier visit
+  function loadLater() {
+    const events = ["scroll", "pointerdown", "keydown", "touchstart"];
+    const options = { capture: true, passive: true };
+    function start() {
+      events.forEach((name) => window.removeEventListener(name, start, options));
+      // They may have declined while waiting
+      if (choice === "granted") load();
+    }
+    events.forEach((name) => window.addEventListener(name, start, options));
+    window.addEventListener("load", () => setTimeout(start, 4000));
   }
 
   function deleteCookies() {
@@ -81,6 +95,6 @@
   document.addEventListener("DOMContentLoaded", render);
   document.addEventListener("astro:after-swap", render);
 
-  if (choice === "granted") load();
+  if (choice === "granted") loadLater();
   else deleteCookies(); // clears cookies set before the banner existed
 })();

@@ -10,7 +10,8 @@ export default defineConfig({
   // Cloudflare Pages serves /page/index.html at /page/ and 308s /page to it,
   // so every internal link, canonical and sitemap URL uses the trailing slash.
   trailingSlash: "always",
-  build: { format: "directory" },
+  // All CSS goes in the page so no stylesheet blocks rendering. The CSP already allows inline styles.
+  build: { format: "directory", inlineStylesheets: "always" },
   image: {
     // Markdown pictures become responsive WebP. Components add AVIF as well.
     layout: "constrained",

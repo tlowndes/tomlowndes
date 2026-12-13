@@ -1,13 +1,13 @@
 ---
-title: "The AuDHD EDC: Packing for Friction, Not Fantasy"
-metaTitle: "AuDHD EDC: Packing for Friction"
-description: "Why my everyday carry isn't about tactical survival tools, but managing sensory overload, executive dropouts, and surviving the daily crawl."
+title: "The ADHD EDC: Packing for Friction, Not Fantasy (an AuDHD kit)"
+metaTitle: "ADHD EDC: Packing for Friction (an AuDHD Kit)"
+description: "My ADHD everyday carry (EDC): kit for sensory overload, executive dropouts and the daily crawl, not tactical survival fantasy."
 date: 2026-09-25
 tags: [neurodiversity, autism, ADHD, edc]
 draft: false
 ---
 
-If you spend five minutes tumbling down the internet’s Everyday Carry rabbit hole, you’d think the average morning errand requires the logistics of a combat drop into hostile territory. 
+This is my ADHD EDC, or more exactly my AuDHD one. If you spend five minutes tumbling down the internet’s Everyday Carry rabbit hole, you’d think the average morning errand requires the logistics of a combat drop into hostile territory.
 
 Grown adults obsessing over bead-blasted titanium pry bars, tactical tourniquets, and pocket blades hefty enough to field-dress a feral hog in a petrol station car park. It’s gear theatre. Pure, unfiltered Walter Mitty fantasy.
 
