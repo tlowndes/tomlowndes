@@ -24,8 +24,8 @@ export const WORK: Metadata = {
 };
 
 export const PROJECTS: Metadata = {
-  TITLE: "Projects: App, Brand and Web Design",
-  DESCRIPTION: "Selected design work by Tom Lowndes: brand systems, print production, digital interfaces, small apps and the case studies behind them.",
+  TITLE: "Design Portfolio: Brand, Print and App Work",
+  DESCRIPTION: "Tom Lowndes' design portfolio: brand systems, print production, small apps and the case studies behind them.",
 };
 
 export const USES: Metadata = {
