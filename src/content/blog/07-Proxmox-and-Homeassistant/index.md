@@ -1,4 +1,5 @@
 ---
+slug: "proxmox-and-homeassistant"
 title: "Proxmox and Homeassistant"
 description: "Notes on creating a Proxmox server at home and setting up Home Assistant on it."
 date: "12/12/2024"

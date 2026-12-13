@@ -1,4 +1,5 @@
 ---
+slug: "navigating-creative-chaos"
 title: "Navigating Creative Chaos: The Solo Navigator System"
 metaTitle: "Navigating Creative Chaos"
 description: "As many of you know, I'm a creative designer, and I'm also someone who navigates the world with both ADHD and autism."

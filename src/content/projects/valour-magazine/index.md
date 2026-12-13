@@ -43,4 +43,4 @@ The contents spread lays out the whole issue at a glance, from the perfect cup o
 
 Valour is a concept project, not a published magazine. But it's a good reminder that the simplest idea, committed to all the way through, usually beats the clever one.
 
-I wrote up how it came together, and what went wrong along the way, in the blog post [Hiding the Face: How One Big Letter Became a Magazine](/blog/13-valour-hiding-the-face/).
+I wrote up how it came together, and what went wrong along the way, in the blog post [Hiding the Face: How One Big Letter Became a Magazine](/blog/valour-hiding-the-face/).

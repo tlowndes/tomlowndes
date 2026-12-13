@@ -1,4 +1,5 @@
 ---
+slug: "digital-mise-en-place"
 title: "Digital Mise-en-Place: My Air-Gapped Keychain Rescue Kit"
 metaTitle: "Digital Mise-en-Place: Rescue Kit"
 description: "Why 100% cloud reliance is an executive function trap, and how a dual-partitioned SanDisk drive on my Orbitkey keeps my digital life running off-grid."

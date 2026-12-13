@@ -1,4 +1,5 @@
 ---
+slug: "auto-folder-creation"
 title: "Supercharge Your Creative Workflow"
 description: "If you're anything like me, you know that keeping your projects organized is crucial to maintaining your sanity and productivity."
 date: "06/10/2024"

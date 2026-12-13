@@ -1,4 +1,5 @@
 ---
+slug: "tiny-tools-less-friction"
 title: "Tiny Tools, Less Friction: Two Apps I Built to Stop Starting From Zero"
 metaTitle: "Tiny Tools, Less Friction: Two Apps"
 description: "How a folder-making script grew into a desktop app, and why I built an Android app that drops tasks and links straight into my Obsidian vault."
@@ -9,13 +10,13 @@ draft: false
 
 Starting things is the hard part. Not the doing, the *starting*. Making the same set of folders for the fifth time that week. Having a thought on my phone and nowhere to put it, so it quietly disappears.
 
-If you've read my posts about [ADHD and AuDHD](/blog/11-the-audhd-edc-packing/), you'll know friction at the start of a task is where things fall over for me. So I stopped looking for a cleverer system and went after something simpler: fewer steps between a thought and somewhere safe for it.
+If you've read my posts about [ADHD and AuDHD](/blog/the-audhd-edc-packing/), you'll know friction at the start of a task is where things fall over for me. So I stopped looking for a cleverer system and went after something simpler: fewer steps between a thought and somewhere safe for it.
 
 That led to two small apps. One for my PC, one for my phone.
 
 ## App one: Auto Folder Creator
 
-This one started life as a Python script. If you missed it, [here's the original post](/blog/03-auto-folder-creation/): hit Caps Lock + D, a terminal pops up, pick a project type, type a name, done.
+This one started life as a Python script. If you missed it, [here's the original post](/blog/auto-folder-creation/): hit Caps Lock + D, a terminal pops up, pick a project type, type a name, done.
 
 It worked, but it was a terminal prompt: no preview, no job numbers, and no way to tidy up the folders I'd made before the script existed. I had to run it every single time, it only really lived on one machine, and there's no Python on my main PC these days. I wanted something clean that felt like a proper app: friendlier to use, and not tied to a terminal window and a script. That's why it became an Electron app.
 

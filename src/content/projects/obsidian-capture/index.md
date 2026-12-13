@@ -62,10 +62,10 @@ I'm a designer, not an Android developer, so I built this with Claude Code. I wo
 
 That meant I spent my time on the design calls: what goes on screen, what gets cut, and how a tap should feel. It took me from a mockup to a working app on my phone much faster than learning Android development from scratch, and made it cheap to try an idea, live with it for a day and change it. AI is also part of the product itself, in the Brain dump's Sort it.
 
-I wrote about the same way of working in [Rebuilding My Portfolio With Claude Code](/blog/14-portfolio-rebuild-with-claude-code/).
+I wrote about the same way of working in [Rebuilding My Portfolio With Claude Code](/blog/portfolio-rebuild-with-claude-code/).
 
 **Design:** the interface, the faceted gem identity, and the Flight Deck theme and layout.
 
 **Built with:** Claude Code, Kotlin and Jetpack Compose on Android, and a Windows desktop app sharing the same core.
 
-I wrote more about how the first version and my [Auto Folder Creator](/projects/auto-folder-creator/) came together in [Tiny Tools, Less Friction](/blog/11-tiny-tools-less-friction/).
+I wrote more about how the first version and my [Auto Folder Creator](/projects/auto-folder-creator/) came together in [Tiny Tools, Less Friction](/blog/tiny-tools-less-friction/).

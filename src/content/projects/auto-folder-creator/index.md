@@ -9,7 +9,7 @@ repoURL: "https://github.com/tlowndes/Auto-folder-creation/tree/desktop-app"
 
 Every new job begins the same way. Make a folder. Make the same subfolders inside it. Name everything the same way you did last time, and try to remember what you called it. Then, somewhere in the middle of it, start doing the actual work. It's dull, it's repetitive and it's exactly the kind of thing a computer should be doing for you.
 
-I'd already automated it once, with a [Python script triggered by Caps Lock + D](/blog/03-auto-folder-creation/). It worked, but it lived in a terminal window, and I had to run it every time. So I rebuilt it as a proper desktop app.
+I'd already automated it once, with a [Python script triggered by Caps Lock + D](/blog/auto-folder-creation/). It worked, but it lived in a terminal window, and I had to run it every time. So I rebuilt it as a proper desktop app.
 
 ![Auto Folder Creator main window](../../../assets/afc-final-create.png)
 

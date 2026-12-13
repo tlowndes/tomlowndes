@@ -1,4 +1,5 @@
 ---
+slug: "how-to-set-up-pfsense"
 title: "How to Set Up pfSense, a Zyxel Switch and UniFi for VLANs"
 metaTitle: "pfSense, Zyxel and UniFi VLAN Setup Guide"
 description: "A practical guide to configuring Guest, IoT, and Office VLANs with pfSense, a Zyxel managed switch, and UniFi access points for safer, tidier networks."

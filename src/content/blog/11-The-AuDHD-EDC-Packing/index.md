@@ -1,4 +1,5 @@
 ---
+slug: "the-audhd-edc-packing"
 title: "The ADHD EDC: Packing for Friction, Not Fantasy (an AuDHD kit)"
 metaTitle: "ADHD EDC: Packing for Friction (an AuDHD Kit)"
 description: "My ADHD everyday carry (EDC): kit for sensory overload, executive dropouts and the daily crawl, not tactical survival fantasy."

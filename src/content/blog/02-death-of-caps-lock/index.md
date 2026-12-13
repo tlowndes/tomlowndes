@@ -1,4 +1,5 @@
 ---
+slug: "death-of-caps-lock"
 title: "The Death of Caps Lock, Embracing the Hyper Key"
 metaTitle: "Death of Caps Lock: The Hyper Key"
 description: "I hate Caps Lock. It does one thing and one thing only, so here is why I turned it into a Hyper key instead."
