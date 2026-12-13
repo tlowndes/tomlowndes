@@ -1,5 +1,5 @@
 ---
-slug: "13-valour-hiding-the-face"
+slug: "valour-hiding-the-face"
 title: "Hiding the Face: How One Big Letter Became a Magazine"
 metaTitle: "Hiding the Face: Making Valour Magazine"
 description: "The story behind Valour, a concept men's magazine from my final-year project: a cut-out V over the cover face, a screen print and editorial spreads."

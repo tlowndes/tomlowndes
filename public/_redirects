@@ -1,2 +1,40 @@
 # Browsers and crawlers often request /sitemap.xml. The build publishes /sitemap-index.xml.
 /sitemap.xml /sitemap-index.xml 301
+
+# Blog URLs lost their number prefixes. Old links, with and without the trailing slash, and old share images redirect.
+/blog/01-10-years/ /blog/10-years/ 301
+/blog/01-10-years /blog/10-years/ 301
+/blog/02-death-of-caps-lock/ /blog/death-of-caps-lock/ 301
+/blog/02-death-of-caps-lock /blog/death-of-caps-lock/ 301
+/blog/03-auto-folder-creation/ /blog/auto-folder-creation/ 301
+/blog/03-auto-folder-creation /blog/auto-folder-creation/ 301
+/og/blog/03-auto-folder-creation.jpg /og/blog/auto-folder-creation.jpg 301
+/blog/04-my-second-brain/ /blog/my-second-brain/ 301
+/blog/04-my-second-brain /blog/my-second-brain/ 301
+/blog/05-automating-downloads-folder-with-python/ /blog/automating-downloads-folder-with-python/ 301
+/blog/05-automating-downloads-folder-with-python /blog/automating-downloads-folder-with-python/ 301
+/blog/08-level-up-your-life/ /blog/level-up-your-life/ 301
+/blog/08-level-up-your-life /blog/level-up-your-life/ 301
+/og/blog/08-level-up-your-life.jpg /og/blog/level-up-your-life.jpg 301
+/blog/06-proxmox-and-homeassistant/ /blog/proxmox-and-homeassistant/ 301
+/blog/06-proxmox-and-homeassistant /blog/proxmox-and-homeassistant/ 301
+/blog/09-autism-wtf/ /blog/autism-wtf/ 301
+/blog/09-autism-wtf /blog/autism-wtf/ 301
+/blog/10-how-to-set-up-pfsense/ /blog/how-to-set-up-pfsense/ 301
+/blog/10-how-to-set-up-pfsense /blog/how-to-set-up-pfsense/ 301
+/blog/07-navigating-creative-chaos/ /blog/navigating-creative-chaos/ 301
+/blog/07-navigating-creative-chaos /blog/navigating-creative-chaos/ 301
+/blog/11-the-audhd-edc-packing/ /blog/the-audhd-edc-packing/ 301
+/blog/11-the-audhd-edc-packing /blog/the-audhd-edc-packing/ 301
+/og/blog/11-the-audhd-edc-packing.jpg /og/blog/the-audhd-edc-packing.jpg 301
+/blog/12-digital-mise-en-place/ /blog/digital-mise-en-place/ 301
+/blog/12-digital-mise-en-place /blog/digital-mise-en-place/ 301
+/og/blog/12-digital-mise-en-place.jpg /og/blog/digital-mise-en-place.jpg 301
+/blog/11-tiny-tools-less-friction/ /blog/tiny-tools-less-friction/ 301
+/blog/11-tiny-tools-less-friction /blog/tiny-tools-less-friction/ 301
+/og/blog/11-tiny-tools-less-friction.jpg /og/blog/tiny-tools-less-friction.jpg 301
+/blog/13-valour-hiding-the-face/ /blog/valour-hiding-the-face/ 301
+/blog/13-valour-hiding-the-face /blog/valour-hiding-the-face/ 301
+/og/blog/13-valour-hiding-the-face.jpg /og/blog/valour-hiding-the-face.jpg 301
+/blog/14-portfolio-rebuild-with-claude-code/ /blog/portfolio-rebuild-with-claude-code/ 301
+/blog/14-portfolio-rebuild-with-claude-code /blog/portfolio-rebuild-with-claude-code/ 301

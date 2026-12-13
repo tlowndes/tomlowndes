@@ -1,5 +1,5 @@
 ---
-slug: "14-portfolio-rebuild-with-claude-code"
+slug: "portfolio-rebuild-with-claude-code"
 title: "Designer, Not a Developer: Rebuilding My Site With Claude Code"
 metaTitle: "Rebuilding My Portfolio With Claude Code"
 description: "How I used Claude Code to audit, redesign and fix my own portfolio site, what I decided, where I pushed back and what other designers can take from it."

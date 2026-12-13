@@ -1,5 +1,5 @@
 ---
-slug: "09-autism-wtf"
+slug: "autism-wtf"
 title: "Diagnosed at 34: Autism, Maybe ADHD and Making Sense of It"
 metaTitle: "Autism at 34: Making Sense of It"
 description: "At 34, I was diagnosed with autism — and possibly ADHD. Here’s how that late diagnosis reshaped how I understand myself, work, and everyday life."

@@ -1,4 +1,5 @@
 ---
+slug: "my-second-brain"
 title: "My Second Brain - Obsidian"
 description: "How I use Obsidian as a second brain: daily notes, folders for projects, areas and resources, and a simple split between temporary and permanent ideas."
 date: "06/18/2024"
