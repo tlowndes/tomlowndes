@@ -26,7 +26,7 @@ const { title, description, image, imageAlt, article, fullTitle, noindex, jsonLd
   <head>
     <Head title={fullTitle ? title : `${title} | ${SITE.NAME}`} description={description} image={image} imageAlt={imageAlt} article={article} noindex={noindex} jsonLd={jsonLd} />
     <!-- Google Analytics and Clarity load from this file only after the visitor accepts -->
-    <script is:inline src="/js/analytics.js"></script>
+    <script is:inline defer src="/js/analytics.js"></script>
   </head>
   <body>
     <!-- Stops Cloudflare's email obfuscation rewriting mailto links to /cdn-cgi/l/email-protection, which crawlers report as broken -->
