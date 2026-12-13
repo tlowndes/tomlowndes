@@ -1,4 +1,5 @@
 ---
+slug: "08-level-up-your-life"
 title: "Level Up Your Life: Building Obsidian Toolboxes for Creativity"
 metaTitle: "Level Up Your Life: Obsidian Toolboxes"
 description: "If you’re anything like me, your brain is a whirlwind of ideas, projects, and that nagging feeling that you're forgetting something *important*"
