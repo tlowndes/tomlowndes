@@ -38,10 +38,10 @@ Before you start throwing junk into a bag, you need rules. Otherwise, you’re j
 
 Keys are universally the first casualty of an absent mind. A single massive bunch feels like dragging an anchor, so splitting them into dedicated, functional modules keeps each half light, purposeful, and idiot-proof.
 
-* **The Car Key Setup:** Paired with a VAFOTON 240W Short USB-C Cable (21cm) on the ring. It bends double on itself into a clean fob loop. No messy cable spaghetti, no frantic rooting through the bottom of a backpack—just a fast, rugged charging lead instantly ready when your phone or laptop drops into the red mid-commute.
-* **The House Keys Setup:** Tamed inside an Orbitkey holder to kill that maddening jingle that slowly grates your nerves on a long walk. Tucked neatly onto the ring are two vital safeguards:
-  * **SanDisk Ultra Dual Drive Go (128GB):** While I rely on Proton Drive for my day-to-day cloud storage, having a local fallback on your physical keys is non-negotiable. I keep this drive partitioned: one half runs Ventoy loaded with live Linux ISOs for emergency system rescues or diagnostics, while the rest is raw physical storage for shifting heavy project files off-grid when network speeds crawl or cloud sync fails.
-  * **Resqme Car Escape Tool:** A spring-loaded window breaker and seatbelt cutter that clips securely without adding bulk, handling the real-world safety check without the macho survivalist posturing.
+* **The Car Key Setup:** Paired with a [VAFOTON 240W Short USB-C Cable](/uses/car-key-module/) (21cm) on the ring. It bends double on itself into a clean fob loop. No messy cable spaghetti, no frantic rooting through the bottom of a backpack—just a fast, rugged charging lead instantly ready when your phone or laptop drops into the red mid-commute.
+* **The House Keys Setup:** Tamed inside an [Orbitkey](/uses/orbitkey-system/) holder to kill that maddening jingle that slowly grates your nerves on a long walk. Tucked neatly onto the ring are two vital safeguards:
+  * **[SanDisk Ultra Dual Drive Go (128GB)](/uses/sandisk-rescue-drive/):** While I rely on [Proton Drive](/uses/proton-suite/) for my day-to-day cloud storage, having a local fallback on your physical keys is non-negotiable. I keep this drive partitioned: one half runs Ventoy loaded with live Linux ISOs for emergency system rescues or diagnostics, while the rest is raw physical storage for shifting heavy project files off-grid when network speeds crawl or cloud sync fails.
+  * **[Resqme Car Escape Tool](/uses/resqme-tool/):** A spring-loaded window breaker and seatbelt cutter that clips securely without adding bulk, handling the real-world safety check without the macho survivalist posturing.
 
 ---
 
@@ -51,8 +51,8 @@ The world is loud, abrasive, and relentlessly uncaring. When sensory static pile
 
 ![Everyday carry on a wooden desk: notebook, earbuds, keys, power bank, sling bag and utility knife](../../../assets/blog/edc-packing/flatlay.jpg)
 
-* **Google Pixel Buds Pro:** Active noise cancellation isn't for background tunes; it's acoustic body armour. They cut through the low-frequency drone of supermarket chillers, scraping chairs, and the unbearable scrape of ambient human chatter with a low profile that stays comfortable for hours.
-* **Loop Quiet 2 Earplugs:** Lithium-ion batteries die; simple silicone doesn't. Kept on the bag's zip pull like an old cook's pocket steel, they offer immediate acoustic relief the second an environment turns hostile.
+* **[Google Pixel Buds Pro](/uses/pixel-buds-pro/):** Active noise cancellation isn't for background tunes; it's acoustic body armour. They cut through the low-frequency drone of supermarket chillers, scraping chairs, and the unbearable scrape of ambient human chatter with a low profile that stays comfortable for hours.
+* **[Loop Quiet 2 Earplugs](/uses/loop-quiet-2/):** Lithium-ion batteries die; simple silicone doesn't. Kept on the bag's zip pull like an old cook's pocket steel, they offer immediate acoustic relief the second an environment turns hostile.
 * **A Proper Microfibre Cloth:** A single greasy smudge on your lenses will quietly gnaw at your sanity for two hours before you realise why you want to put your fist through drywall. Clean glass is baseline sanity.
 * **A Heavy Tactile Coin or Fidget:** When kinetic restlessness hits, your hands need something to grip, roll, and anchor against. A heavy piece of machined metal gives chaotic energy somewhere to go without you chewing your knuckles raw.
 
@@ -64,8 +64,8 @@ Working memory is a treacherous thing. Rely on it, and it will drop your keys in
 
 ![Open pocket notebook with a pen and pencil on a white background](../../../assets/blog/edc-packing/notebook.jpg)
 
-* **Field Notes Kraft Dot-Grid Notebook:** Paper doesn't ping, nag, or demand a firmware update. It just sits there, waiting for the ink. A quick scribble, a rough wireframe, a fleeting thought—captured before it evaporates.
-* **Uni Jetstream 4&1 Multi-Pen:** One tool, four ink colours, a pencil, and an eraser. It’s the kitchen workhorse knife of stationeries: functional, unpretentious, and completely reliable.
+* **[Field Notes Kraft Dot-Grid Notebook](/uses/field-notes/):** Paper doesn't ping, nag, or demand a firmware update. It just sits there, waiting for the ink. A quick scribble, a rough wireframe, a fleeting thought—captured before it evaporates.
+* **[Uni Jetstream 4&1 Multi-Pen](/uses/uni-jetstream/):** One tool, four ink colours, a pencil, and an eraser. It’s the kitchen workhorse knife of stationeries: functional, unpretentious, and completely reliable.
 * **Matador Waterproof Travel Pill Canister:** An airtight aluminium capsule holding an afternoon stimulant and emergency analgesics. Running out of neurochemical bandwidth miles from home isn't an inconvenience; it's an unforced disaster.
 
 ---
@@ -76,11 +76,11 @@ It’s almost never the grand disasters that break you; it’s the paper cuts. T
 
 Instead of loose tools rattling at the bottom of the bag, I keep the functional hardware consolidated into a compact fabric magazine pouch with an elastic side loop. It’s clean, silent, and keeps everything indexed where muscle memory expects it to be:
 
-* **Olight Pro Torch:** Phone flashlights are clumsy battery drains. Having a dedicated high-output, reliable beam ready in an instant cuts through poorly lit paths, unlit car boots, or hunting under desks without torching your mobile's power.
-* **Swann-Morton Retractable Scalpel:** Forget giant, intimidating folding knives with oversized pocket clips. A proper British surgical retractable handle gives you clean, surgical-grade precision for splitting delivery boxes, clean scoring, or slicing through stubborn packaging without looking like you’re looking for a brawl.
-* **B-2 Probe by STLTH:** Slipped into the elastic pen loop on the side of the pouch. A precision, low-profile utility probe built for fine manipulation, prying open tight electronics tabs, scraping labels, and sorting out fiddly components when your fingers or a flat edge simply won't reach.
+* **[Olight Pro Torch](/uses/olight-pro/):** Phone flashlights are clumsy battery drains. Having a dedicated high-output, reliable beam ready in an instant cuts through poorly lit paths, unlit car boots, or hunting under desks without torching your mobile's power.
+* **[Swann-Morton Retractable Scalpel](/uses/swann-morton-scalpel/):** Forget giant, intimidating folding knives with oversized pocket clips. A proper British surgical retractable handle gives you clean, surgical-grade precision for splitting delivery boxes, clean scoring, or slicing through stubborn packaging without looking like you’re looking for a brawl.
+* **[B-2 Probe by STLTH](/uses/b2-probe/):** Slipped into the elastic pen loop on the side of the pouch. A precision, low-profile utility probe built for fine manipulation, prying open tight electronics tabs, scraping labels, and sorting out fiddly components when your fingers or a flat edge simply won't reach.
 * **Mr. Green Travel Nail Clippers:** A rogue hangnail or jagged edge will hook onto your jumper and command 100% of your brain’s processing power until you bite it bloody. These fold surgical-flat and kill the problem dead.
-* **Anker Nano Power Bank:** Tangled leads add an unnecessary executive tax. A battery block that slots straight into the tail of your phone eliminates low-battery dread when you desperately need train tickets or navigation.
+* **[Anker Nano Power Bank](/uses/anker-nano-bank/):** Tangled leads add an unnecessary executive tax. A battery block that slots straight into the tail of your phone eliminates low-battery dread when you desperately need train tickets or navigation.
 * **Emergency Sugar or Protein:** AuDHD interoception is notoriously broken. You don’t get hungry; you suddenly discover you’re shaky, sweating, and furious at an inanimate object. Carry a snack before low blood sugar makes a fool of you.
 
 ---

@@ -3,23 +3,51 @@ import { type CollectionEntry, getCollection, render } from "astro:content";
 import PageLayout from "@layouts/PageLayout.astro";
 import Container from "@components/Container.astro";
 import BackToPrev from "@components/BackToPrev.astro";
+import SectionHeading from "@components/SectionHeading.astro";
 import { assetFor } from "@lib/images";
 import ContentPicture from "@components/ContentPicture.astro";
 import { articleSchema } from "@lib/schema";
 
 export async function getStaticPaths() {
-  const items = await getCollection("uses", ({ data }) => !data.draft);
+  const CATEGORY_ORDER = ["carry", "sensory", "utility", "digital", "security", "homelab"];
+  // A category with a single note has no neighbour. Point at the pages a reader would open next.
+  const RELATED_FALLBACK: Record<string, string[]> = {
+    "proton-suite": ["sandisk-rescue-drive", "orbitkey-system"],
+  };
+
+  function byCatalogue(a: CollectionEntry<"uses">, b: CollectionEntry<"uses">) {
+    const byCategory = CATEGORY_ORDER.indexOf(a.data.category) - CATEGORY_ORDER.indexOf(b.data.category);
+    if (byCategory !== 0) return byCategory;
+    return a.data.title.localeCompare(b.data.title, "en-GB");
+  }
+
+  function relatedTo(all: CollectionEntry<"uses">[], item: CollectionEntry<"uses">) {
+    const same = all.filter((entry) => entry.data.category === item.data.category);
+    if (same.length >= 3) {
+      const index = same.findIndex((entry) => entry.id === item.id);
+      return [same[(index + 1) % same.length], same[(index + 2) % same.length]];
+    }
+    const fallback = (RELATED_FALLBACK[item.id] ?? [])
+      .map((id) => all.find((entry) => entry.id === id))
+      .filter((entry): entry is CollectionEntry<"uses"> => Boolean(entry));
+    if (fallback.length >= 2) return fallback.slice(0, 2);
+    const index = all.findIndex((entry) => entry.id === item.id);
+    return [1, 2].map((step) => all[(index + step) % all.length]);
+  }
+
+  const items = (await getCollection("uses", ({ data }) => !data.draft)).sort(byCatalogue);
   return items.map((item) => ({
     params: { slug: item.id },
-    props: { item },
+    props: { item, related: relatedTo(items, item) },
   }));
 }
 
 type Props = {
   item: CollectionEntry<"uses">;
+  related: CollectionEntry<"uses">[];
 };
 
-const { item } = Astro.props;
+const { item, related } = Astro.props;
 const { Content } = await render(item);
 const hero = assetFor(item.filePath, item.data.image);
 
@@ -150,6 +178,30 @@ const jsonLd = articleSchema({
           <Content />
         </div>
       </div>
+
+      {related.length > 0 && (
+        <nav class="space-y-4" aria-label="More from the stack">
+          <SectionHeading title="More from the stack" href="/uses/" linkLabel="All uses →" />
+          <ul class="grid gap-3 sm:grid-cols-2">
+            {related.map((entry) => (
+              <li>
+                <a
+                  href={`/uses/${entry.id}/`}
+                  class="group flex h-full flex-col gap-1 rounded-xl border border-black/10 bg-white/60 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-black/25 hover:bg-white dark:border-white/10 dark:bg-neutral-900/40 dark:hover:border-white/25 dark:hover:bg-neutral-900/80"
+                >
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-black/65 dark:text-white/65">{entry.data.role}</span>
+                  <span class="text-sm font-semibold text-black dark:text-white group-hover:underline underline-offset-4">
+                    {entry.data.title}
+                  </span>
+                  <span class="text-xs text-black/65 dark:text-white/65 line-clamp-2 leading-relaxed">
+                    {entry.data.why}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
     </div>
   </Container>
 </PageLayout>
