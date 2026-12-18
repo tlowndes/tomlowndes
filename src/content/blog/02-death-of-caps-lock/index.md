@@ -2,7 +2,7 @@
 slug: "death-of-caps-lock"
 title: "The Death of Caps Lock, Embracing the Hyper Key"
 metaTitle: "Death of Caps Lock: The Hyper Key"
-description: "I hate Caps Lock. It does one thing and one thing only, so here is why I turned it into a Hyper key instead."
+description: "I hate Caps Lock. It does one thing and one thing only, so I turned it into a Hyper key with AutoHotkey and used the spare key for real shortcuts."
 date: "05/14/2024"
 tags: [tech, workflow, design, ui/ux, coding]
 ---

@@ -15,7 +15,7 @@ In a professional kitchen, the line cook lives and dies by *mise-en-place*: ever
 
 My previous breakdown of my daily carry focused on physical friction: cutting ambient noise, offloading working memory to dot-grid paper, and eliminating sensory snags before they trigger an executive freeze. But digital friction is just as lethal to an AuDHD brain. The moment an operating system corrupts, a local broadband provider drops off a cliff, or an authentication portal demands a two-factor SMS while roaming with zero mobile signal, your focus doesn't just stutter—it evaporates.
 
-This is the digital half of the kit: a 128GB SanDisk Ultra Dual Drive Go sitting on my Orbitkey, partitioned down the middle into an emergency bare-metal bootloader and an air-gapped, zero-dependency data station.
+This is the digital half of the kit: a 128GB [SanDisk Ultra Dual Drive Go](/uses/sandisk-rescue-drive/) sitting on my [Orbitkey](/uses/orbitkey-system/), partitioned down the middle into an emergency bare-metal bootloader and an air-gapped, zero-dependency data station.
 
 ---
 
@@ -70,7 +70,7 @@ DATA-PORTABLE/
     └── CheatSheets/             # Terminal, POSIX, and Git triage guides
 ```
 
-The `00_STORAGE_GENERAL` folder sits at the top with an open `Inbox`. When you need to move a 12GB video export from a desktop to a client's laptop without waiting for Proton Drive to upload and re-download, it drops straight in here.
+The `00_STORAGE_GENERAL` folder sits at the top with an open `Inbox`. When you need to move a 12GB video export from a desktop to a client's laptop without waiting for [Proton Drive](/uses/proton-suite/) to upload and re-download, it drops straight in here.
 
 ---
 
@@ -109,7 +109,7 @@ Nothing sensitive lives unencrypted on this drive. While the diagnostic tools an
 
 * **KeePassXC Portable (`.kdbx`):** A read-only snapshot of critical master passwords, 2FA manual recovery seeds, and router credentials. It requires no network handshake and no cloud ping. It decrypts locally in RAM using a master key and keyfile.
 * **Encrypted Identity Storage:** High-resolution scans of travel documents, driving licences, and vehicle insurance certificates are locked inside a secure container, untouched by public machines.
-* **Portable WireGuard Configs:** Pre-downloaded `.conf` profiles from Proton VPN. Whether running a live Linux session via Ventoy or launching through a portable client, network egress can be forced through an encrypted tunnel in two clicks.
+* **Portable WireGuard Configs:** Pre-downloaded `.conf` profiles from [Proton VPN](/uses/proton-suite/). Whether running a live Linux session via Ventoy or launching through a portable client, network egress can be forced through an encrypted tunnel in two clicks.
 
 ---
 

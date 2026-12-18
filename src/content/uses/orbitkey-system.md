@@ -12,7 +12,7 @@ buyLabel: "Official Orbitkey Store"
 
 ## How I use it
 
-It holds my house keys, plus my Resqme tool and SanDisk rescue drive. It's quiet, secure and easy to find in a bag. I've had it for under a year.
+It holds my house keys, plus my [Resqme tool](/uses/resqme-tool/) and [SanDisk rescue drive](/uses/sandisk-rescue-drive/). It's quiet, secure and easy to find in a bag. I've had it for under a year.
 
 ## Eliminating the Rattle
 

@@ -15,7 +15,7 @@ I keep work and client files on it, plus personal files, and I back it up monthl
 
 ## Architecture & Partitioning
 
-Cloud infrastructure is convenient until you hit an authentication loop without mobile reception or need to revive a corrupted machine. This drive lives permanently on the Orbitkey house stack. It also carries my work, client and personal files, which I back up monthly.
+Cloud infrastructure is convenient until you hit an authentication loop without mobile reception or need to revive a corrupted machine. This drive lives permanently on the [Orbitkey](/uses/orbitkey-system/) house stack. It also carries my work, client and personal files, which I back up monthly.
 
 ```text
 SANDISK-128GB/

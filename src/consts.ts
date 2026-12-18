@@ -25,7 +25,7 @@ export const WORK: Metadata = {
 
 export const PROJECTS: Metadata = {
   TITLE: "Design Portfolio: Brand, Print and App Work",
-  DESCRIPTION: "Tom Lowndes' design portfolio: brand systems, print production, small apps and the case studies behind them.",
+  DESCRIPTION: "Tom Lowndes' design portfolio: brand systems, print production and small apps, with case studies from magazines and posters to websites and desktop tools.",
 };
 
 export const USES: Metadata = {
@@ -48,7 +48,7 @@ export const WEB3FORMS_KEY = "2b88b315-cd04-4d42-81fe-fc3899e7ad14";
 
 export const CV: Metadata = {
   TITLE: "CV: Design Lead, Brand, Print, Digital",
-  DESCRIPTION: "Design lead with 13+ years across brand, print, packaging, digital and video. CV and portfolio downloads.",
+  DESCRIPTION: "Design lead with 13+ years across brand, print, packaging, digital and video. Read the experience, or download the CV and open the portfolio PDF.",
 };
 
 export const SOCIALS: Socials = [
