@@ -1,54 +1,102 @@
 // Cookie consent, then Google Analytics (GA4) and Microsoft Clarity.
-// Neither is requested until the visitor chooses Accept. On later pages they load on the first
-// interaction, or 4 seconds after the page has loaded, so they don't slow the first paint.
+// Neither is requested until the visitor chooses Accept.
+// After that, a page view is sent immediately and again on each Astro view transition.
+// The router does not fire a second window "load", so page views listen for astro:page-load.
 (function () {
+  // The script tag survives view transitions. Don't bind twice if it is evaluated again.
+  if (window.__tlAnalytics) return;
+  window.__tlAnalytics = true;
+
   const GA_ID = "G-XHZP9XQC73";
   const CLARITY_ID = "zrw1rjgvfq";
   const KEY = "analytics-consent";
-  let loaded = false;
+  let gaLoaded = false;
+  let clarityLoaded = false;
   let reopened = false;
   let choice = null;
+  let trackedUrl = "";
   try { choice = localStorage.getItem(KEY); } catch { /* storage blocked: ask again next visit */ }
 
+  let gaReady = false;
+  const pendingViews = [];
+
   function addScript(src) {
+    if (document.querySelector(`script[src="${src}"]`)) return;
     const script = document.createElement("script");
     script.async = true;
     script.src = src;
-    document.head.appendChild(script);
+    // View transitions replace <head> and <body>, and the router waits for any
+    // unmarked <script src> before it finishes the swap. Marking it executed
+    // and parking it on <html> (which is not swapped) lets the download finish.
+    script.dataset.astroExec = "";
+    document.documentElement.appendChild(script);
+  }
+
+  // Page views queued before gtag.js hooks dataLayer.push are dropped, except
+  // the first. Hold them until the hook is in place, then send each one.
+  function watchForGtag() {
+    const stubPush = window.dataLayer.push;
+    let tries = 0;
+    const timer = setInterval(() => {
+      if (window.dataLayer.push === stubPush) {
+        // An ad blocker never loads the tag. Stop checking after half a minute.
+        if (++tries > 600) clearInterval(timer);
+        return;
+      }
+      clearInterval(timer);
+      gaReady = true;
+      for (const payload of pendingViews) window.gtag("event", "page_view", payload);
+      pendingViews.length = 0;
+    }, 50);
+  }
+
+  function pageUrl() {
+    return location.href.split("#")[0];
+  }
+
+  function sendPageView() {
+    if (!gaLoaded || choice !== "granted" || !window.gtag) return;
+    const url = pageUrl();
+    if (url === trackedUrl) return;
+    trackedUrl = url;
+    const payload = {
+      page_title: document.title,
+      page_location: url,
+      page_path: location.pathname + location.search,
+    };
+    if (gaReady) window.gtag("event", "page_view", payload);
+    else pendingViews.push(payload);
   }
 
   function load() {
-    if (loaded) return;
-    loaded = true;
+    if (choice !== "granted") return;
 
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("consent", "default", {
-      analytics_storage: "granted",
-      ad_storage: "denied",
-      ad_user_data: "denied",
-      ad_personalization: "denied",
-    });
-    window.gtag("js", new Date());
-    window.gtag("config", GA_ID);
-    addScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
-
-    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
-    addScript("https://www.clarity.ms/tag/" + CLARITY_ID);
-  }
-
-  // For visitors who accepted on an earlier visit
-  function loadLater() {
-    const events = ["scroll", "pointerdown", "keydown", "touchstart"];
-    const options = { capture: true, passive: true };
-    function start() {
-      events.forEach((name) => window.removeEventListener(name, start, options));
-      // They may have declined while waiting
-      if (choice === "granted") load();
+    if (!gaLoaded) {
+      gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      // Page views are sent by sendPageView, with the URL captured at send time,
+      // so a view transition before gtag.js arrives still records the right page.
+      window.gtag("consent", "default", {
+        analytics_storage: "granted",
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+      });
+      window.gtag("js", new Date());
+      window.gtag("config", GA_ID, { send_page_view: false });
+      addScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
+      watchForGtag();
     }
-    events.forEach((name) => window.addEventListener(name, start, options));
-    window.addEventListener("load", () => setTimeout(start, 4000));
+
+    if (!clarityLoaded) {
+      clarityLoaded = true;
+      window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+      addScript("https://www.clarity.ms/tag/" + CLARITY_ID);
+    }
+
+    sendPageView();
   }
 
   function deleteCookies() {
@@ -77,7 +125,7 @@
     if (value === "granted") return load();
     deleteCookies();
     // Reload to stop scripts that are already running
-    if (loaded) location.reload();
+    if (gaLoaded || clarityLoaded) location.reload();
   }
 
   document.addEventListener("click", (event) => {
@@ -94,7 +142,11 @@
   });
   document.addEventListener("DOMContentLoaded", render);
   document.addEventListener("astro:after-swap", render);
+  document.addEventListener("astro:page-load", () => {
+    render();
+    if (choice === "granted") load();
+  });
 
-  if (choice === "granted") loadLater();
+  if (choice === "granted") load();
   else deleteCookies(); // clears cookies set before the banner existed
 })();
