@@ -10,7 +10,7 @@ type Props = {
   description: string;
   image?: string;
   imageAlt?: string;
-  article?: { published: Date };
+  article?: { published: Date; modified?: Date };
   // Use the title as-is, without the " | Tom Lowndes" suffix
   fullTitle?: boolean;
   // Keep the page out of search results (e.g. form confirmation pages)

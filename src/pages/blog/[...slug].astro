@@ -4,6 +4,7 @@ import PageLayout from "@layouts/PageLayout.astro";
 import Container from "@components/Container.astro";
 import FormattedDate from "@components/FormattedDate.astro";
 import { readingTime, shareSource } from "@lib/utils";
+import { isLaterUtcDay, resolveModifiedDate } from "@lib/dates";
 import BackToPrev from "@components/BackToPrev.astro";
 import SectionHeading from "@components/SectionHeading.astro";
 import ContactBlock from "@components/ContactBlock.astro";
@@ -26,13 +27,18 @@ type Props = {
 
 const { post, newer, older } = Astro.props;
 const { Content } = await render(post);
+const published = post.data.date;
+const modified = resolveModifiedDate(published, post.data.updatedDate, post.filePath);
+const showUpdated = isLaterUtcDay(modified, published);
 const shareImage = shareSource(post) && `/og/blog/${post.id}.jpg`;
 const jsonLd = articleSchema({
+  type: "Article",
   url: new URL(Astro.url.pathname, Astro.site).href,
   headline: post.data.title,
   description: post.data.description,
   image: new URL(shareImage ?? "/og-default.png", Astro.site).href,
-  published: post.data.date,
+  published,
+  modified,
 });
 const siblings = [
   older && { label: "← Older", entry: older },
@@ -40,7 +46,7 @@ const siblings = [
 ].filter(Boolean) as { label: string; entry: CollectionEntry<"blog"> }[];
 ---
 
-<PageLayout title={post.data.metaTitle ?? post.data.title} description={post.data.description} image={shareImage} imageAlt={post.data.title} article={{ published: post.data.date }} jsonLd={jsonLd}>
+<PageLayout title={post.data.metaTitle ?? post.data.title} description={post.data.description} image={shareImage} imageAlt={post.data.title} article={{ published, modified }} jsonLd={jsonLd}>
   <Container>
     <div class="space-y-12">
       <div class="animate">
@@ -54,7 +60,13 @@ const siblings = [
         <div class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] uppercase tracking-widest text-black/65 dark:text-white/65">
           <span>Field Note</span>
           <span>//</span>
-          <FormattedDate date={post.data.date} />
+          <FormattedDate date={published} />
+          {showUpdated && (
+            <>
+              <span>//</span>
+              <span>Updated <FormattedDate date={modified} /></span>
+            </>
+          )}
           <span>//</span>
           <span>{readingTime(post.body)}</span>
         </div>

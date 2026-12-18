@@ -43,18 +43,33 @@ export const siteGraph = {
   ],
 };
 
-// Blog posts use BlogPosting; pages without a publish date (Uses) use a plain WebPage
-export function articleSchema(opts: { type?: string; url: string; headline: string; description: string; image: string; published?: Date }) {
+// Blog posts use Article so crawlers that look for that type (Ahrefs' article check) match it.
+// Pages without a publish date (Uses) pass type: "WebPage".
+export function articleSchema(opts: {
+  type?: string;
+  url: string;
+  headline: string;
+  description: string;
+  image?: string;
+  published?: Date;
+  modified?: Date;
+}) {
+  let modified = opts.modified ?? opts.published;
+  if (opts.published && modified && modified.getTime() < opts.published.getTime()) {
+    modified = opts.published;
+  }
   return {
     "@context": "https://schema.org",
-    "@type": opts.type ?? "BlogPosting",
+    "@type": opts.type ?? "Article",
     headline: opts.headline,
     description: opts.description,
-    image: opts.image,
-    ...(opts.published && { datePublished: opts.published.toISOString(), dateModified: opts.published.toISOString() }),
-    author: { "@id": PERSON_ID },
+    ...(opts.image ? { image: opts.image } : {}),
+    ...(opts.published && { datePublished: opts.published.toISOString() }),
+    ...(modified && { dateModified: modified.toISOString() }),
+    author: { "@type": "Person", "@id": PERSON_ID, name: SITE.NAME, url: `${ORIGIN}/` },
     publisher: { "@id": ORG_ID },
-    mainEntityOfPage: opts.url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": opts.url },
+    url: opts.url,
     isPartOf: { "@id": WEBSITE_ID },
   };
 }
