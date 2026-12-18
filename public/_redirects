@@ -1,6 +1,10 @@
 # Browsers and crawlers often request /sitemap.xml. The build publishes /sitemap-index.xml.
 /sitemap.xml /sitemap-index.xml 301
 
+# The freelance services page was removed. The design portfolio covers that work.
+/services/ /projects/ 301
+/services /projects/ 301
+
 # Blog URLs lost their number prefixes. Old links, with and without the trailing slash, and old share images redirect.
 /blog/01-10-years/ /blog/10-years/ 301
 /blog/01-10-years /blog/10-years/ 301
