@@ -10,6 +10,9 @@ const blog = defineCollection({
     metaTitle: z.string().optional(),
     description: z.string(),
     date: z.coerce.date(),
+    // Last meaningful revision. When omitted, the build uses the last content commit
+    // if git history is available, otherwise the publish date.
+    updatedDate: z.coerce.date().optional(),
     draft: z.boolean().optional(),
     image: z.string().optional(),
     tags: z.array(z.string()).optional(),
