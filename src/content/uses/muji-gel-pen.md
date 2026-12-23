@@ -1,5 +1,6 @@
 ---
 title: "Muji Gel Pen with Cap (0.5mm)"
+updated: 2026-12-12
 category: "sensory"
 role: "Everyday Writing Pen"
 badge: "0.5mm Cap-Type Gel Pen"

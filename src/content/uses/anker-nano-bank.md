@@ -1,5 +1,6 @@
 ---
 title: "Anker Nano Power Bank"
+updated: 2026-12-12
 category: "utility"
 role: "Zero-Cable Battery Backup"
 badge: "Built-In Foldable USB-C"

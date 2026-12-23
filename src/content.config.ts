@@ -61,6 +61,8 @@ const uses = defineCollection({
     buyLabel: z.string().optional(),
     draft: z.boolean().optional(),
     date: z.coerce.date().optional(),
+    // Last meaningful revision. Sitemap lastmod prefers this over git history.
+    updated: z.coerce.date().optional(),
     link: z.string().optional(),
   }),
 });

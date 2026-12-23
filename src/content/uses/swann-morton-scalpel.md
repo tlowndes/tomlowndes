@@ -1,5 +1,6 @@
 ---
 title: "Swann-Morton Retractable Scalpel"
+updated: 2026-12-12
 category: "utility"
 role: "Precision Cutting"
 badge: "Retractable Safety Scalpel"

@@ -1,5 +1,6 @@
 ---
 title: "Google Pixel Buds Pro"
+updated: 2026-12-12
 category: "sensory"
 role: "Acoustic Body Armour"
 badge: "Active Noise Cancellation"

@@ -1,5 +1,6 @@
 ---
 title: "Car Key Module & VAFOTON 240W Cable"
+updated: 2026-12-18
 category: "carry"
 role: "Rapid Power Tether"
 badge: "21cm • 240W PD 3.1 Loop"

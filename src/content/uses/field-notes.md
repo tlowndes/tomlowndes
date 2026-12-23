@@ -1,6 +1,7 @@
 ---
 title: "Field Notes Pitch Black (Dot-Graph 3.5\" x 5.5\")"
-metaTitle: "Field Notes Pitch Black Dot-Graph Notebook"
+metaTitle: "Field Notes Pitch Black Notebook"
+updated: 2026-12-23
 category: "sensory"
 role: "Working Memory Offload"
 badge: "Zero-Notification Scratchpad"

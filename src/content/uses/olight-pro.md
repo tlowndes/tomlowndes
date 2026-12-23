@@ -1,5 +1,6 @@
 ---
 title: "Olight ArkPro"
+updated: 2026-12-12
 category: "utility"
 role: "Inspection & Everyday Torch"
 badge: "White Light • UV • Green Laser"

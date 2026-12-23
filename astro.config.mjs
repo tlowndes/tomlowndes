@@ -2,6 +2,7 @@ import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
+import { serializeSitemapItem } from "./src/lib/sitemap.ts";
 
 export default defineConfig({
   site: "https://tomlowndes.co.uk",
@@ -22,6 +23,8 @@ export default defineConfig({
     sitemap({
       // Form confirmation page: only reached after sending a message
       filter: (page) => !page.includes("/contact/thanks/"),
+      // Per-URL lastmod from frontmatter or git. Never stamps the build date.
+      serialize: serializeSitemapItem,
     }),
   ],
   vite: {
