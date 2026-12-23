@@ -1,5 +1,6 @@
 ---
 title: "Loop Quiet 2 Earplugs"
+updated: 2026-12-12
 category: "sensory"
 role: "Passive Acoustic Shield"
 badge: "Passive Silicone • Zero Battery"

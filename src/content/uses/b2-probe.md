@@ -1,5 +1,6 @@
 ---
 title: "B-2 Probe by STLTH"
+updated: 2026-12-12
 category: "utility"
 role: "Fine Component Manipulation"
 badge: "Non-Metallic Micro-Probe • 9g"

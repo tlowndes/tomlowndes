@@ -1,5 +1,6 @@
 ---
 title: "SanDisk Ultra Dual Drive Go (128GB)"
+updated: 2026-12-18
 category: "carry"
 role: "Offline Field Station"
 badge: "Dual USB-C / USB-A • Ventoy"

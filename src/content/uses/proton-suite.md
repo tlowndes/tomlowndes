@@ -1,5 +1,7 @@
 ---
 title: "Proton Suite (Mail, Calendar, Drive & Pass)"
+metaTitle: "Proton Suite (Mail, Calendar, Drive)"
+updated: 2026-12-23
 category: "security"
 role: "Primary Privacy Architecture"
 badge: "End-to-End Encrypted"

@@ -1,5 +1,6 @@
 ---
 title: "Orbitkey Key Organiser Rig"
+updated: 2026-12-18
 category: "carry"
 role: "Acoustic Pocket Ergonomics"
 badge: "Silent Stack • Locking Hardware"

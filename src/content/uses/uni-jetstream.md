@@ -1,5 +1,6 @@
 ---
 title: "Uni Jetstream 4&1 Multi-Pen"
+updated: 2026-12-12
 category: "sensory"
 role: "All-in-One Writing Workhorse"
 badge: "4 Inks + 0.5mm Pencil + Eraser"

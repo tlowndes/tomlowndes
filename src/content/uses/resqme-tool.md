@@ -1,5 +1,6 @@
 ---
 title: "Resqme Car Escape Tool"
+updated: 2026-10-27
 category: "carry"
 role: "Emergency Safety"
 badge: "Spring-Loaded • Glass & Belt"
