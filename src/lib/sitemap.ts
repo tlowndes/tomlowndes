@@ -5,6 +5,13 @@ import { gitContentModified } from "./dates";
 
 const ROOT = process.cwd();
 
+// Homepage and contact have no frontmatter date. These are the last content-commit
+// days from a full clone, used only when git history is shallow or missing.
+const STATIC_GIT_FALLBACK: Record<string, string> = {
+  "/": "2026-12-12",
+  "/contact/": "2026-12-10",
+};
+
 type Frontmatter = {
   slug?: string;
   draft?: boolean;
@@ -144,7 +151,7 @@ function buildLastmodMap(): Map<string, string> {
     const explicit = pageUpdatedDate(filePath);
     const gitDate = gitContentModified(page.file);
     // Pages that declare `const updated` own that date. Git is only a fallback.
-    let modified = explicit ?? gitDate;
+    let modified = explicit ?? gitDate ?? parseDate(STATIC_GIT_FALLBACK[page.route]);
     if (page.route === "/blog/") modified = laterDate(modified, newest(blogDates));
     if (page.route === "/projects/") modified = laterDate(modified, newest(projectDates));
     if (page.route === "/uses/") modified = laterDate(modified, newest(usesDates));
