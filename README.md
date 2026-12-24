@@ -1,6 +1,6 @@
 # tomlowndes.co.uk
 
-The source for my personal site: portfolio, CV, blog and a few extra pages. It's a static site built with [Astro](https://astro.build) and Tailwind CSS, starting from the [Astro Nano](https://github.com/markhorn-dev/astro-nano) theme.
+The source for my personal site: portfolio, blog and a few extra pages. It's a static site built with [Astro](https://astro.build) and Tailwind CSS, starting from the [Astro Nano](https://github.com/markhorn-dev/astro-nano) theme.
 
 **Live site:** [tomlowndes.co.uk](https://tomlowndes.co.uk)
 
@@ -9,7 +9,6 @@ The source for my personal site: portfolio, CV, blog and a few extra pages. It's
 - **Projects:** selected design work, from brand systems and print to the small desktop and mobile tools I build
 - **Services:** freelance branding, websites, app design and social graphics, with starting prices
 - **Experience:** recent roles, shown on the homepage
-- **CV:** an online CV, with the CV and portfolio PDFs to download
 - **Blog:** notes on design, workflow, AuDHD-friendly systems and self-hosting
 - **Uses:** the hardware, everyday carry and software I use daily
 - **Now:** what I'm focused on at the moment

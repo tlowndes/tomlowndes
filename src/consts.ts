@@ -46,11 +46,6 @@ export const CONTACT: Metadata = {
 // Web3Forms access key. Public by design: it only lets the form send to the inbox it was created for.
 export const WEB3FORMS_KEY = "2b88b315-cd04-4d42-81fe-fc3899e7ad14";
 
-export const CV: Metadata = {
-  TITLE: "CV: Design Lead, Brand, Print, Digital",
-  DESCRIPTION: "Design lead with 13+ years across brand, print, packaging, digital and video. Read the experience, or download the CV and open the portfolio PDF.",
-};
-
 export const SOCIALS: Socials = [
   { 
     NAME: "mastodon",
