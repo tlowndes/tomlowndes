@@ -9,7 +9,7 @@ import ContactBlock from "@components/ContactBlock.astro";
 import { NOW } from "@consts";
 
 // Bump this when the page content changes
-const updated = new Date("2026-12-10");
+const updated = new Date("2026-12-24");
 ---
 
 <PageLayout title={NOW.TITLE} description={NOW.DESCRIPTION}>
@@ -40,71 +40,57 @@ const updated = new Date("2026-12-10");
         </h1>
         <div class="prose-block space-y-4 text-black/75 dark:text-white/75">
           <p>
-            Late summer into autumn has a way of resetting the slate. The days are shifting, and after the daily creative grind, I actually want to make things that last. The to-do list, though? That bastard only grows. From design systems that live half-finished in my second brain to house repairs, garden experiments, and the endless pottering that makes a place feel like home—it’s a juggling act. One part therapy, one part chaos.
+            The end of December is the hour before service. The place is quiet, the knives are sharp, and you know full well it's about to kick off. For me, that's January: a new in-house role, and other people's systems to learn from the bottom up.
           </p>
           <p>
-            I’m reading more, stepping away from notification loops, and taking my time. Life’s good.
+            So I'm doing prep. Reading, breaking things, fixing them, writing down what I did. The to-do list? Still only grows. But it's a better class of problem than it used to be.
+          </p>
+        </div>
+      </section>
+
+      <!-- Learning SEO -->
+      <section class="animate space-y-4">
+        <SectionHeading title="01. Learning SEO" />
+        <div class="prose-block space-y-3 text-black/75 dark:text-white/75">
+          <p>
+            SEO has a reputation, and it earned it. For every person doing honest work there's another in a cheap suit selling you page one by Friday. Strip that away and it's a decent, unglamorous craft: work out what people are actually asking for, then give it to them without wasting their time.
+          </p>
+          <p>
+            This site is the test kitchen. Search Console, page speed, on-page writing, how AI search picks its sources. I try it here first, where the only person I can poison is me.
           </p>
         </div>
       </section>
 
       <!-- Building small tools -->
       <section class="animate space-y-4">
-        <SectionHeading title="01. Building Small Tools" />
+        <SectionHeading title="02. Building Small Tools" />
         <div class="prose-block space-y-3 text-black/75 dark:text-white/75">
           <p>
-            In my spare time I've been building the small apps I wish already existed. Each one removes a step I was tired of repeating, and each one has taught me a new toolchain along the way. I wrote about the thinking behind the first two in <Link href="/blog/tiny-tools-less-friction/">Tiny Tools, Less Friction</Link>.
+            Nobody asked for these. I build them because some small, stupid thing annoyed me one time too many, and swearing at it wasn't working. The thinking behind the first two is in <Link href="/blog/tiny-tools-less-friction/">Tiny Tools, Less Friction</Link>.
           </p>
           <ul class="list-disc pl-5 space-y-2">
             <li>
-              <strong class="text-black dark:text-white"><Link href="/projects/auto-folder-creator/">Auto Folder Creator</Link>:</strong> a Windows desktop app that builds a project's folders, brief and job number in one keystroke. It's the grown-up version of my old Caps Lock + D script.
+              <strong class="text-black dark:text-white"><Link href="/projects/obsidian-capture/">Flight Deck</Link>:</strong> tasks, focus, habits and reading, all running off my Obsidian vault. It started life as two buttons. Now it's the first thing I look at every day, and the one I can't leave alone.
             </li>
             <li>
-              <strong class="text-black dark:text-white"><Link href="/projects/obsidian-capture/">Flight Deck</Link>:</strong> my daily home screen app for tasks, focus, habits and reading, built on my Obsidian vault. It started as Vault Capture.
+              <strong class="text-black dark:text-white"><Link href="/projects/piholegotchi/">Piholegotchi</Link>:</strong> an old hacking gadget, rescued from a drawer and given honest work. It sits on the shelf and tells me how many ads it's eaten, what's playing and when the bins go out.
             </li>
             <li>
-              <strong class="text-black dark:text-white"><Link href="/projects/folder-tidy/">Folder Tidy</Link>:</strong> the newest one. A Windows app that clears out empty folders, sorts finished downloads into the right place and lets me undo any of it. It's built and in daily use, and I'm still polishing it before it goes public.
-            </li>
-          </ul>
-          <p>
-            Next up is getting the code tidy enough to publish, and working out which annoyance gets an app next.
-          </p>
-        </div>
-      </section>
-
-      <!-- Digital & Physical Mise-en-Place -->
-      <section class="animate space-y-4">
-        <SectionHeading title="02. Digital Mise-en-Place & Guardrails" />
-        <div class="prose-block space-y-3 text-black/75 dark:text-white/75">
-          <p>
-            When focus is finite, small paper cuts in your setup drain your bandwidth before you even touch real work. Lately, I’ve been applying strict rules to protect my working memory and attention:
-          </p>
-          <ul class="list-disc pl-5 space-y-2">
-            <li>
-              <strong class="text-black dark:text-white">Decluttering the Digital Field:</strong> Stripping out unused apps, dead bookmarks, and 40-tag folder trees that inevitably fail. Moving toward flat directories, a single drop inbox, and fast search so my digital desk is as clean as my physical workspace.
-            </li>
-            <li>
-              <strong class="text-black dark:text-white">Analog Buffer First:</strong> Catching ideas and scratchpad logic in a <Link href="/uses/field-notes/">pocket dot-grid notebook</Link> before reaching for a screen. Paper carries zero notification traps.
-            </li>
-            <li>
-              <strong class="text-black dark:text-white">The Sensory Shield:</strong> Using <Link href="/uses/pixel-buds-pro/">active noise cancellation</Link> and familiar soundscapes to mute ambient household and street static whenever I need deep focus.
+              <strong class="text-black dark:text-white"><Link href="https://github.com/tlowndes/vinylpi" external>Vinyl Pi</Link>:</strong> a turntable, a Raspberry Pi, and records in every room. Completely unnecessary. Drop the needle, press play, no regrets.
             </li>
           </ul>
         </div>
       </section>
 
-      <!-- Server & Hardware Tinkering -->
+      <!-- Home setup -->
       <section class="animate space-y-4">
-        <SectionHeading title="03. Hardware & Server Overhaul" />
+        <SectionHeading title="03. Home Setup" />
         <div class="prose-block space-y-3 text-black/75 dark:text-white/75">
           <p>
-            <strong class="text-black dark:text-white">Moving Away from Hypervisor Bloat:</strong> I’m planning a move away from Proxmox. While it served its purpose, managing complex virtualization and nested containers stopped being fun and turned into an administrative chore. I’m currently planning a simple, bare-metal server build to keep running costs down and maintenance minimal—tools should serve you, not demand weekend maintenance.
+            I broke up with Proxmox. It was clever, it was powerful, and it wanted every weekend I had. The home server runs ZimaOS now: plain, dependable, no drama. The neighbourhood caff of operating systems, and I mean that as the highest praise.
           </p>
           <p>
-            <strong class="text-black dark:text-white">3D Printing Pause:</strong> 3D printing has come to a temporary halt. I’ve outgrown my current setup and am weighing up whether to invest in a more reliable, low-maintenance printer later down the line.
-          </p>
-          <p>
-            <strong class="text-black dark:text-white">The Air-Gapped Keychain Station:</strong> Completed my <Link href="/uses/sandisk-rescue-drive/">emergency USB-C rescue drive</Link>. Half is partitioned for Ventoy live environments, and the rest hosts an air-gapped terminal dashboard with local offline documentation so I’m never stranded by connectivity hiccups.
+            The 3D printer is still benched. I've outgrown it, and I'm not ready to throw money at its replacement. We're not speaking.
           </p>
         </div>
       </section>
@@ -114,18 +100,7 @@ const updated = new Date("2026-12-10");
         <SectionHeading title="04. What I'm Reading" />
         <div class="prose-block space-y-3 text-black/75 dark:text-white/75">
           <p>
-            <strong class="text-black dark:text-white">Project Hail Mary by Andy Weir</strong>
-          </p>
-          <p>
-            Diving into <em>Project Hail Mary</em>. It’s hard science fiction at its most engaging: a lone astronaut waking up with amnesia on a desperate, one-way interstellar mission, forced to science his way out of catastrophic problems one controlled experiment at a time.
-          </p>
-          <p>
-            Weir nails that methodical, iterative problem-solving loop where panic is set aside in favour of testing hypotheses, building bespoke tools out of whatever is at hand, and documenting findings. It’s practical, brilliant, and completely engrossing.
-          </p>
-          <p>
-            <Link href="https://www.amazon.co.uk/Project-Hail-Mary-Andy-Weir/dp/1529157463" external>
-              More info on Amazon UK &rarr;
-            </Link>
+            <Link href="https://www.amazon.co.uk/Project-Hail-Mary-Andy-Weir/dp/1529157463" external><em>Project Hail Mary</em></Link> by Andy Weir. A man wakes up alone, a very long way from home, with no idea who he is and a job to do. No chosen one, no speeches. Just someone frightened and competent, working the problem with whatever's in reach. My kind of book.
           </p>
         </div>
       </section>
