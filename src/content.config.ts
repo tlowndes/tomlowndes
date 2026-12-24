@@ -22,7 +22,8 @@ const blog = defineCollection({
 const work = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/work" }),
   schema: z.object({
-    company: z.string(),
+    company: z.string().optional(),
+    dateLabel: z.string().optional(),
     role: z.string(),
     dateStart: z.coerce.date(),
     dateEnd: z.union([z.coerce.date(), z.string()]),

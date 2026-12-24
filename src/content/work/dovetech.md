@@ -1,6 +1,5 @@
 ---
-company: "Dove Technology"
-role: "Lead Creative Designer"
+role: "Lead Creative Designer, in-house"
 dateEnd: "11/11/2025"
 dateStart: "07/07/2021"
 ---
