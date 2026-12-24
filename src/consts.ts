@@ -35,7 +35,7 @@ export const USES: Metadata = {
 
 export const NOW: Metadata = {
   TITLE: "Now: What I'm Building and Reading",
-  DESCRIPTION: "What I'm focused on right now: a new in-house role, learning SEO, building small apps, my home server setup and what I'm reading.",
+  DESCRIPTION: "What I'm focused on right now: a new in-house role, brushing up on SEO, building small apps, my home server setup and what I'm reading.",
 };
 
 export const CONTACT: Metadata = {
