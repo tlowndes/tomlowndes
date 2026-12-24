@@ -139,7 +139,6 @@ function buildLastmodMap(): Map<string, string> {
     { route: "/blog/", file: "src/pages/blog/index.astro" },
     { route: "/projects/", file: "src/pages/projects/index.astro" },
     { route: "/uses/", file: "src/pages/uses/index.astro" },
-    { route: "/cv/", file: "src/pages/cv/index.astro" },
     { route: "/now/", file: "src/pages/now/index.astro" },
     { route: "/privacy/", file: "src/pages/privacy.astro" },
     { route: "/contact/", file: "src/pages/contact/index.astro" },

@@ -5,6 +5,11 @@
 /services/ /projects/ 301
 /services /projects/ 301
 
+# The CV page and PDF were removed.
+/cv/ / 301
+/cv / 301
+/Tom-Lowndes-CV.pdf / 301
+
 # Blog URLs lost their number prefixes. Old links, with and without the trailing slash, and old share images redirect.
 /blog/01-10-years/ /blog/10-years/ 301
 /blog/01-10-years /blog/10-years/ 301
