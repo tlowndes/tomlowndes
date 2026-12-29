@@ -1,0 +1,208 @@
+---
+import PageLayout from "@layouts/PageLayout.astro";
+import Container from "@components/Container.astro";
+import BackToPrev from "@components/BackToPrev.astro";
+import "@fontsource/instrument-serif/400-italic.css";
+import "@fontsource/space-grotesk/700.css";
+import "@fontsource/ibm-plex-mono/600.css";
+import "@fontsource/anton/400.css";
+import "@fontsource/bodoni-moda/400-italic.css";
+import "@fontsource/bodoni-moda/700.css";
+import "@fontsource/syne/700.css";
+
+type Stone = {
+  name: string;
+  face: string;
+  dates: string;
+  epitaph: string;
+  cause: string;
+  obituary: string;
+  survivedBy?: string;
+};
+
+const DEAD: Stone[] = [
+  {
+    name: "Win Jar",
+    face: "f-lora",
+    dates: "Dec 2026",
+    epitaph: "Never got a win in it.",
+    cause: "Didn't need it",
+    obituary: "Built, tested and given its own Friday reminder. Then I looked at an empty jar and realised I didn't want one. It was deleted without a single entry.",
+    survivedBy: "Nobody",
+  },
+  {
+    name: "Second Look",
+    face: "f-instrument",
+    dates: "Nov to Dec 2026",
+    epitaph: "It took one.",
+    cause: "Never used",
+    obituary: "Rebuilt from scratch on Christmas Eve, and dropped the same day. It rounded contrast ratios down so nothing passed by luck, and it measured colours properly. A careful answer to a question I wasn't asking.",
+    survivedBy: "A lasting suspicion of light grey text",
+  },
+  {
+    name: "Safelight",
+    face: "f-grotesk",
+    dates: "Oct to Nov 2026",
+    epitaph: "It did everything, briefly.",
+    cause: "Ambition",
+    obituary: "Twelve days old, with 47 commits. It scanned four photo sources, found duplicates, recognised faces, edited photos and recorded the screen. Along the way it swallowed two of my smaller apps, Snapsort and Keepshot. Both of them outlived it.",
+    survivedBy: "Snapsort and Keepshot",
+  },
+  {
+    name: "Hanger",
+    face: "f-mono",
+    dates: "26 to 27 Nov 2026",
+    epitaph: "Fifty commits. Two days. No survivors.",
+    cause: "Already had one",
+    obituary: "Tasks, meals, birthdays, errands, packing lists and the record on the turntable, all in one window. Nearly all of it already lived in Flight Deck. Its own notes admit the desktop version had never been run on a real Windows install.",
+    survivedBy: "Flight Deck, which was fine all along",
+  },
+  {
+    name: "Daily Slip",
+    face: "f-anton",
+    dates: "1 Nov 2026",
+    epitaph: "Gone to print.",
+    cause: "Promoted",
+    obituary: "Six commits in a day, most of them about persuading a tiny printer to slow down. It worked well enough to earn a proper home, and the idea now lives inside Flight Deck. The only resident here with a happy ending.",
+    survivedBy: "Flight Deck's Daily Slip",
+  },
+  {
+    name: "Applied",
+    face: "f-bodoni",
+    dates: "1 Nov 2026",
+    epitaph: "We regret to inform you.",
+    cause: "The job hunt ended",
+    obituary: "It lived in the Windows tray and reminded you to chase people after seven days. Then I got a job, and it became the first applicant I had to let go.",
+    survivedBy: "One job",
+  },
+  {
+    name: "Mood Board Builder",
+    face: "f-syne",
+    dates: "2 Nov 2026",
+    epitaph: "The mood passed.",
+    cause: "Neglect",
+    obituary: "It went from nothing to version 1.0.0 in a day, with three layouts and print-quality export. It had no known faults. I just never opened it again.",
+    survivedBy: "A folder of images, still untidy",
+  },
+  {
+    name: "Chat Bubble",
+    face: "f-bodoni-italic",
+    dates: "31 Oct 2026",
+    epitaph: "Seen. Not replied to.",
+    cause: "Ignored",
+    obituary: "A small bubble that sat on top of everything and told you how many messages you hadn't read. It turns out the phone was already doing that.",
+    survivedBy: "The phone",
+  },
+];
+
+const UNMARKED: Stone = {
+  name: "First 30 Days",
+  face: "f-instrument",
+  dates: "29 Dec 2026",
+  epitaph: "Should have been a note. Was a note.",
+  cause: "An app for starting a new job. It was a note.",
+  obituary: "",
+};
+---
+
+<PageLayout title="The Graveyard" fullTitle description="Headstones for the side projects I killed, with what each one taught me.">
+  <Container>
+    <div class="animate mb-8">
+      <BackToPrev href="/">
+        Back to home
+      </BackToPrev>
+    </div>
+
+    <div class="space-y-12">
+      <section class="animate space-y-5 border-b border-black/10 dark:border-white/10 pb-8">
+        <span class="font-mono text-[11px] uppercase tracking-widest text-black/65 dark:text-white/65">
+          Dead projects // {DEAD.length + 1} entries
+        </span>
+        <div class="space-y-2">
+          <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-black dark:text-white">
+            The <span class="font-serif italic font-normal text-black/65 dark:text-white/65">Graveyard.</span>
+          </h1>
+          <p class="text-sm text-black/70 dark:text-white/70 leading-relaxed">
+            Not everything makes it. These are the ones I built, or nearly built, and let go.
+          </p>
+        </div>
+      </section>
+
+      <div class="space-y-10">
+        <section class="animate space-y-4">
+          <div class="flex items-center gap-3">
+            <h2 class="font-mono text-sm font-semibold text-black dark:text-white">2026</h2>
+            <div class="h-px flex-1 bg-black/10 dark:bg-white/10"></div>
+            <span class="font-mono text-[11px] text-black/65 dark:text-white/65">{DEAD.length} projects</span>
+          </div>
+
+          <ul class="flex flex-col gap-3">
+            {DEAD.map((stone) => (
+              <li class={`grave-entry ${stone.face}`}>
+                <details class="group rounded-xl border border-black/10 bg-white/60 p-4 transition-all duration-200 hover:border-black/25 hover:bg-white dark:border-white/10 dark:bg-neutral-900/40 dark:hover:border-white/25 dark:hover:bg-neutral-900/80">
+                  <summary class="cursor-pointer list-none flex gap-3 sm:items-baseline justify-between">
+                    <div class="space-y-1 min-w-0">
+                      <h3 class="grave-name text-black dark:text-white group-hover:underline underline-offset-4">{stone.name}</h3>
+                      <p class="text-xs sm:text-sm text-black/65 dark:text-white/65 leading-relaxed">{stone.epitaph}</p>
+                      <p class="pt-1 font-mono text-[10px] text-black/60 dark:text-white/60">Cause: {stone.cause}</p>
+                    </div>
+                    <div class="flex flex-col items-end shrink-0 gap-1 font-mono text-[11px] text-black/65 dark:text-white/65">
+                      <span>{stone.dates}</span>
+                      <span class="text-[10px]">Obituary ↓</span>
+                    </div>
+                  </summary>
+                  <div class="grave-obit pt-4 mt-4 border-t border-black/10 dark:border-white/10">
+                    <p>{stone.obituary}</p>
+                    {stone.survivedBy && (
+                      <p class="font-mono text-[11px] uppercase tracking-wider opacity-65">Survived by: {stone.survivedBy}</p>
+                    )}
+                  </div>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section class="animate space-y-4 border-t border-black/10 dark:border-white/10 pt-8" aria-labelledby="unmarked-h">
+          <div class="flex items-center gap-3">
+            <h2 id="unmarked-h" class="font-mono text-sm font-semibold text-black dark:text-white">The unmarked plot</h2>
+            <div class="h-px flex-1 bg-black/10 dark:bg-white/10"></div>
+          </div>
+          <p class="text-sm text-black/70 dark:text-white/70 leading-relaxed">Ideas that never got as far as being built.</p>
+          <ul class="flex flex-col gap-3">
+            <li class={`grave-entry ${UNMARKED.face}`}>
+              <div class="rounded-xl border border-black/10 bg-white/60 p-4 dark:border-white/10 dark:bg-neutral-900/40">
+                <div class="flex gap-3 sm:items-baseline justify-between">
+                  <div class="space-y-1 min-w-0">
+                    <h3 class="grave-name text-black dark:text-white">{UNMARKED.name}</h3>
+                    <p class="text-xs sm:text-sm text-black/65 dark:text-white/65 leading-relaxed">{UNMARKED.epitaph}</p>
+                    <p class="pt-1 font-mono text-[10px] text-black/60 dark:text-white/60">{UNMARKED.cause}</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-[11px] text-black/65 dark:text-white/65">{UNMARKED.dates}</span>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </Container>
+</PageLayout>
+
+<style>
+  /* Project names: one typeface each, inside the blog card layout */
+  .grave-name { font-size: 1.125rem; line-height: 1.25; font-weight: 600; letter-spacing: -0.01em; }
+  .grave-obit { font-family: var(--font-serif); font-size: 1rem; line-height: 1.7; color: inherit; max-width: 62ch; }
+  .grave-obit p { margin: 0 0 0.75rem; }
+  summary::-webkit-details-marker { display: none; }
+  details summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+
+  .f-lora .grave-name { font-family: var(--font-serif); font-weight: 600; font-size: 1.375rem; }
+  .f-instrument .grave-name { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.625rem; line-height: 1.1; }
+  .f-grotesk .grave-name { font-family: "Space Grotesk", Arial, sans-serif; font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+  .f-mono .grave-name { font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 600; font-size: 1.0625rem; }
+  .f-anton .grave-name { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 0.01em; line-height: 1.05; }
+  .f-bodoni .grave-name { font-family: "Bodoni Moda", Didot, serif; font-weight: 700; font-size: 1.375rem; font-variant: small-caps; }
+  .f-syne .grave-name { font-family: "Syne", Arial, sans-serif; font-weight: 700; font-size: 1.125rem; }
+  .f-bodoni-italic .grave-name { font-family: "Bodoni Moda", Didot, serif; font-style: italic; font-weight: 400; font-size: 1.5rem; line-height: 1.1; }
+</style>
