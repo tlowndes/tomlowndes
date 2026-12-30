@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Capsule demo | Tom Lowndes</title>
+<meta name="description" content="A clickable demo of the Time Capsule app with made-up letters. Nothing is saved or sent.">
+<link rel="stylesheet" href="/time-capsule/fonts.css">
+<style>
+/* Four pages: Shelf, Make, Letter, Booth. Sealing happens on Make, opening on Letter. One rounded typeface;
+   only the printed ticket uses the ticket fonts. */
+:root{color-scheme:light;--bg:#f3f8fc;--card:#fff;--ink:#1f2c3d;--soft:#566779;--line:#d8e4ee;--accent:#d63c4c;--ui:'Nunito',system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#dfe1e8;color:#23242f;font:600 15px/1.45 var(--ui);display:flex;flex-direction:column;align-items:center}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.demo-note{margin:0;font-size:12.5px;font-weight:700;color:var(--soft);text-align:center}
+.demo-note a{color:var(--accent)}
+.bar{flex:none;width:100%;max-width:430px;padding:10px 12px 8px;display:grid;gap:8px}
+.jump{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;justify-content:space-between}
+.jump button{flex:none;padding:6px 7px;font-size:12.5px;font-weight:700;color:#50535f;border-radius:8px;white-space:nowrap}
+.jump [aria-pressed=true]{color:#17181f;background:#cbced9}
+.phone{flex:1;min-height:0;width:100%;max-width:430px;background:var(--bg);color:var(--ink);position:relative;overflow:hidden;border-radius:26px 26px 0 0}
+@media (min-width:600px) and (min-height:700px){.phone{flex:0 1 800px;width:390px;border-radius:40px;margin-bottom:20px}}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;padding:18px 20px 20px;overflow-y:auto}
+.screen.on{display:flex}
+.screen>*{flex:none}
+h1{font-weight:900;font-size:30px;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:15px;font-weight:800;color:var(--soft);margin:22px 0 10px}
+p{margin:0;text-wrap:pretty}
+.mid{text-wrap:balance}
+.soft{color:var(--soft)}
+.mid{text-align:center}
+.head{display:flex;justify-content:space-between;align-items:center;min-height:44px;margin-bottom:6px}
+.back{font-weight:800;color:var(--accent);min-height:44px;padding-right:14px}
+.btn{width:100%;min-height:54px;border-radius:18px;background:var(--accent);color:#fff;font-weight:800;font-size:17px;user-select:none;-webkit-user-select:none}
+.btn.alt{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.foot{margin-top:auto;padding-top:18px;display:grid;gap:10px}
+.sticky{position:sticky;bottom:-20px;margin:auto -20px -20px;padding:16px 20px 20px;background:linear-gradient(transparent,var(--bg) 28%)}
+svg{display:block;width:100%;height:auto}
+.name{font-weight:800;font-size:16px;line-height:1.2;display:block}
+.when{font-size:13px;font-weight:700;color:var(--soft);display:block;margin-top:2px}
+
+[hidden]{display:none!important}
+.jump{justify-content:center;gap:6px}
+.jump button{padding:8px 12px;font-size:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.scanbtn{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 2px var(--line);font-weight:800}
+.scanbtn svg{width:20px}
+.link{font-weight:800;color:var(--accent);min-height:44px}
+
+/* shelf */
+.items{display:grid;gap:14px}
+.item{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;text-align:left}
+.item:nth-child(odd) svg{transform:rotate(-4deg)}
+.item:nth-child(even) svg{transform:rotate(3deg)}
+
+/* make */
+label{font-weight:800;display:block;margin:18px 0 7px}
+input,textarea{width:100%;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 14px;font-size:16px}
+.paper{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:14px}
+.paper:focus-within{border-color:var(--ink)}
+.paper textarea{border:0;padding:0;min-height:96px;resize:none;border-radius:0;outline:0;display:block}
+::placeholder{color:var(--soft);opacity:1}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.slot{aspect-ratio:1;border-radius:14px;background:var(--bg);font-weight:800;font-size:14px;color:var(--accent);overflow:hidden}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.chips>*{min-height:44px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 2px var(--line);font-weight:800;font-size:14px;display:grid;place-items:center;position:relative;margin:0;cursor:pointer}
+.chips [aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.chips input{position:absolute;inset:0;opacity:0;padding:0;height:100%;cursor:pointer}
+.chips label:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.chips input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%}
+.fr{margin-top:8px;font-weight:700}
+.warn{text-align:center;font-size:14px;color:var(--soft);font-weight:700;margin-bottom:10px}
+#make .foot,#letter .hold{position:relative;z-index:4}
+#make .sticky{position:sticky;display:block}
+#fx{position:absolute;inset:0;background:var(--bg);opacity:0;visibility:hidden;z-index:3;display:grid;place-items:center;padding-bottom:90px;pointer-events:none}
+#fx svg,.stage svg{width:min(290px,72vw);margin:auto}
+
+/* letter */
+.stage{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer;flex:1 0 auto!important;display:grid;place-items:center;min-height:300px}
+.hero{width:140px;margin:0 auto}
+.big{font-weight:900;font-size:50px;line-height:1.15;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.meter{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:12px}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:9px;transform:scaleX(0);transform-origin:left}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.photos svg{border-radius:18px}
+.note{background:var(--card);border-radius:22px;padding:18px;font-size:17px;line-height:1.5;white-space:pre-line;margin-bottom:12px}
+.note b{display:block;font-weight:800;margin-bottom:4px}
+.note svg{width:110px;border-radius:16px;margin-top:12px}
+.slot-out{overflow:hidden;margin:0 -20px;padding-bottom:22px}
+.printing .ticket{animation:feed 1.1s steps(22) both}
+@keyframes feed{from{transform:translateY(-104%)}}
+.qr{width:128px;height:128px;margin:12px auto 0}
+.scanme{font:500 11.5px 'IBM Plex Mono',monospace;margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* scan */
+#scan{position:absolute;inset:0;z-index:6;background:#121a24;color:#fff;display:flex;flex-direction:column;padding:18px 20px 20px;align-items:center;text-align:center}
+#scan .link{color:#fff;align-self:flex-start}
+#scan :focus-visible{outline-color:#fff}
+.view{position:relative;width:250px;height:250px;margin:auto;display:grid;place-items:center;overflow:hidden;border-radius:34px;background:#24303e}
+.view::after{content:"";position:absolute;inset:0;border:4px solid #fff;border-radius:34px}
+.view .ticket{margin:0;box-shadow:none;transform:translateY(-126px) rotate(-5deg);flex:none}
+.pick{width:100%;display:grid;gap:8px;margin-top:14px}
+.pick button{min-height:48px;border-radius:14px;background:#24303e;color:#fff;font-weight:800}
+
+.web{text-align:center;font-size:13px;font-weight:700;color:var(--soft);background:var(--line);border-radius:12px;padding:8px;margin-bottom:16px}
+/* printed ticket, look A */
+.ticket{width:288px;margin:22px auto 0;background:#fff;color:#000;padding:0 12px 14px;box-shadow:0 8px 24px rgba(30,30,60,.13);text-align:center}
+.tb{margin:0 -12px;background:#000;color:#fff;font:500 13px/22px Oswald,sans-serif;letter-spacing:.25em}
+.hole{width:15px;height:15px;border:1.5px solid #000;border-radius:50%;margin:10px auto}
+.td{font:500 14px Oswald,sans-serif;letter-spacing:.16em}
+.to{font:700 42px/1.25 Oswald,sans-serif}
+.tn{font:600 22px/1.2 'Playfair Display',Georgia,serif;overflow-wrap:anywhere}
+.th{font:italic 400 15px/1.35 'Playfair Display',Georgia,serif;margin-top:5px}
+.tr{display:flex;justify-content:space-between;font:500 11.5px 'IBM Plex Mono',monospace;margin-top:14px}
+.tear{border-top:2px dotted #000;margin:12px 0 0}
+.toast{position:absolute;left:20px;right:20px;bottom:90px;z-index:8;background:var(--ink);color:#fff;border-radius:16px;padding:13px 16px;text-align:center;font-weight:700;opacity:0;visibility:hidden;transition:opacity .2s}
+.toast.on{opacity:1;visibility:visible}
+/* booth: four greyscale photos with grain, printed as one strip */
+.side{color:var(--soft)!important;font-size:13px!important}
+.bshoot{flex:1;flex-direction:column;display:flex}
+.cam{position:relative;width:min(250px,70vw);aspect-ratio:1;margin:18px auto 0;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(30,30,60,.13)}
+#camArt{height:100%}
+.cam svg,.sframe svg{filter:grayscale(1) contrast(1.15)}
+.grain{position:relative;overflow:hidden}
+.grain::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='120' height='120' filter='url(%23n)'/></svg>")}
+.cd{position:absolute;inset:0;z-index:3;display:grid;place-items:center;font:900 96px/1 var(--ui);color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.flash{position:absolute;inset:0;z-index:4;background:#fff;opacity:0;pointer-events:none;transition:opacity .18s}
+.flash.on{opacity:.9}
+.dots{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--accent)}
+.strip{width:min(170px,50vw);margin:22px auto 0;background:#fff;color:#000;padding:9px 9px 12px;box-shadow:0 8px 24px rgba(30,30,60,.13);text-align:center}
+.sframe{position:relative;overflow:hidden;aspect-ratio:1;margin-bottom:6px}
+.cap{display:grid;gap:1px;margin-top:6px;font-weight:800;font-size:13px}
+.cap span{font-size:11px;font-weight:700;color:#444}
+.printing .strip{animation:feed 1.1s steps(22) both}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="bar"><p class="demo-note">Demo with made-up letters. Nothing is saved or sent. <a href="/">Back to portfolio</a></p><div class="jump" role="group" aria-label="Page">
+  <button data-go="shelf">Shelf</button><button data-go="make">Make</button><button data-go="letter">Letter</button><button data-go="booth">Booth</button><button class="side" data-go="friend">Friend’s page</button>
+</div></div>
+<main class="phone">
+  <section class="screen" id="shelf">
+    <div class="row"><h1>Post for later</h1><button class="scanbtn" id="scanBtn"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 6V4q0-2 2-2h2M14 2h2q2 0 2 2v2M18 14v2q0 2-2 2h-2M6 18H4q-2 0-2-2v-2M5 10h10"/></svg>Scan</button></div>
+    <h2>Sealed</h2><div class="items" id="sealedItems"></div>
+    <h2>Opened</h2><div class="items" id="openedItems"></div>
+    <div class="foot sticky"><button class="btn" data-go="make">Make a letter</button></div>
+  </section>
+
+  <section class="screen" id="make">
+    <div class="head"><button class="back" data-go="shelf">Cancel</button><button class="link" data-invite>Invite a friend</button></div>
+    <div class="paper"><textarea id="note" aria-label="Note" placeholder="Hello, future me"></textarea><div class="slots" id="slots"></div></div>
+    <div class="row soft"><span id="prompt"></span><button class="link" id="nextPrompt">Another idea</button></div>
+    <div id="friendList"></div>
+    <label for="name" style="margin-top:8px">Name</label><input id="name" maxlength="40" value="First day at work">
+    <label for="hint">Hint for the ticket, if you like</label><input id="hint" maxlength="60" placeholder="One line">
+    <label id="opensLab">Opens <span id="opensOn"></span></label>
+    <div class="chips" id="chips" role="group" aria-labelledby="opensLab"><button data-m="1">1 month</button><button data-m="12">1 year</button><button data-m="60">5 years</button><label id="dayChip">Pick<input id="day" type="date" aria-label="Pick a day"></label></div>
+    <div class="foot sticky"><p class="warn">No peeking, no changes, no undo. It’s a promise, not a safe, so leave out passwords and private things.</p><button class="btn" id="sealBtn" style="position:relative;z-index:4">Hold to seal</button></div>
+  </section>
+
+  <section class="screen" id="letter">
+    <div class="head"><button class="back" data-go="shelf">Shelf</button><button class="link" data-invite>Invite a friend</button></div>
+    <div id="sealedView">
+      <div class="hero" id="sArt"></div>
+      <div class="mid"><div class="big" id="sDays"></div><p class="soft" id="sFriends"></p></div>
+      <div class="slot-out" id="slotOut"><div class="ticket" id="ticket"></div></div>
+      <button class="btn" id="print">Print ticket</button>
+      <button class="btn alt" id="skip" style="margin-top:10px">Skip to the day</button>
+    </div>
+    <div id="readyView" style="flex:1;flex-direction:column">
+      <h1 class="mid">You’ve got post</h1><p class="soft mid" style="margin-top:6px" id="oSub"></p>
+      <div class="stage" id="openStage"></div>
+      <div class="meter"><i id="openMeter"></i></div><button class="btn" id="openBtn">Hold to open</button>
+    </div>
+    <div id="openedView">
+      <div class="hero" style="width:120px" id="dArt"></div>
+      <h1 class="mid" id="dName"></h1><p class="soft mid" style="margin-top:6px" id="dWait"></p>
+      <div class="photos" id="dPhotos"></div><div id="dNotes"></div>
+      <button class="btn" id="obsidian">See it in Obsidian</button>
+    </div>
+  </section>
+
+  <section class="screen" id="friend">
+    <div class="web">Not in the app: this opens on your friend’s phone</div>
+    <div id="fForm" style="display:flex;flex-direction:column;flex:1">
+      <div class="hero" style="width:110px" id="fArt"></div>
+      <h1 class="mid" style="margin-top:8px" id="fTitle"></h1><p class="soft mid" style="margin-top:8px" id="fSub"></p>
+      <label for="fName">Your name</label><input id="fName" maxlength="30" placeholder="So Tom knows it’s you">
+      <label for="fNote">Your note</label><div class="paper"><textarea id="fNote" placeholder="Hello from the past"></textarea><div class="slots"><button class="slot" id="fPhoto"></button></div></div>
+      <p class="soft" style="margin-top:14px">Once it’s sent you can’t change it. Leave out passwords and private things.</p>
+      <div class="foot"><button class="btn" id="fSend">Pop it in the letter</button></div>
+    </div>
+    <div id="fDone" style="flex:1;flex-direction:column">
+      <div class="hero" style="margin-top:50px" id="fArt2"></div><h1 class="mid" style="margin-top:18px">It’s in!</h1><p class="soft mid" style="margin-top:8px" id="fThanks"></p>
+      <div class="foot"><button class="btn alt" id="fBack">Back to Tom’s phone</button></div>
+    </div>
+  </section>
+
+  <section class="screen" id="booth">
+    <div class="head"><h1>Booth</h1><span class="soft" id="boothCount"></span></div>
+    <p class="soft" style="margin-top:6px">Four quick photos, printed as one black and white strip.</p>
+    <div class="bshoot" id="boothShoot">
+      <div class="cam grain" id="cam"><div id="camArt"></div><div class="cd" id="cd" hidden></div><div class="flash" id="flash"></div></div>
+      <div class="dots" id="dots"></div>
+      <div class="foot sticky"><button class="btn" id="shootBtn">Start</button></div>
+    </div>
+    <div id="boothStrip" hidden>
+      <div class="slot-out" id="stripOut"><div class="strip grain" id="strip"></div></div>
+      <div class="foot"><button class="btn" id="printStrip">Print strip</button><button class="btn alt" id="retake">Retake</button></div>
+    </div>
+  </section>
+  <div id="fx" aria-hidden="true"><div id="fxArt"></div></div>
+  <div id="scan" role="dialog" aria-label="Scan a ticket" hidden>
+    <button class="link" id="scanClose">Close</button>
+    <h1>Scan your ticket</h1>
+    <div class="view"><div class="ticket" id="scanTicket"></div></div>
+    <p>Pick a ticket to hold up</p><div class="pick" id="pick"></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</main>
+<script src="/time-capsule/demo.js"></script>
+</body>
+</html>
