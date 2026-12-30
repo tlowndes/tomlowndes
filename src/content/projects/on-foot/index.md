@@ -4,6 +4,10 @@ description: "A slow letter service. A red post box called Walter carries your m
 date: "Dec 30 2026"
 ---
 
+![Walter, the red post box character, with a letter in his mouth, a blue scarf and a walking stick](../../../assets/on-foot-walter.png)
+
+*Walter, the character.*
+
 **Role:** Designer, solo
 
 **Platform:** Website, mobile first, single-page test build
@@ -19,6 +23,10 @@ Messaging apps sell speed. On Foot makes the wait the point. The hard part is ke
 - **Sandwiches make him later, not faster.** Each person can send one a day. He stops for 15 minutes to eat it. Kindness has a cost: a quarter of an hour, not a free boost.
 - **Walter's voice is short and slightly proud.** He notices weather, walls, hedges and dogs, and never reads the letter. Dispatches come from a written list of around 60 lines rather than being generated on the fly, so the voice stays right.
 - **What didn't work at first.** In the first build, Walter was redrawn by hand rather than from the design's own artwork, so he didn't match the design. The later build uses the design's artwork, and the screens were checked side by side.
+
+![Follow page with a map of Walter's route from Cannock towards Buxton, miles down and to go, and dated dispatches](../../../assets/on-foot-following.png)
+
+*Following your letter on the map.*
 
 ## The result
 
