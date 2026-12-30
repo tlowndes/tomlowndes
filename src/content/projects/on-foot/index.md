@@ -4,8 +4,6 @@ description: "A slow letter service. A red post box called Walter carries your m
 date: "Dec 30 2026"
 ---
 
-A slow letter service. A red post box called Walter carries your message across a map at three miles an hour, and nobody can read it until he arrives.
-
 **Role:** Designer, solo
 
 **Platform:** Website, mobile first, single-page test build
